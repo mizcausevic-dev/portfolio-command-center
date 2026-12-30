@@ -16,13 +16,10 @@ const namedPlatformDefinitions = [
   {
     name: "Kinetic Gain Protocol Suite",
     description:
-      "Twelve open JSON specs for the answer-engine and agent era. Spec text plus JSON Schema plus canonical examples per repo.",
+      "JSON specs for the answer-engine and agent era. Spec text plus JSON Schema plus canonical examples per repo.",
     repos: [
-      { name: "kinetic-gain-protocol-suite", url: "https://github.com/mizcausevic-dev/kinetic-gain-protocol-suite" },
       { name: "aeo-protocol-spec", url: "https://github.com/mizcausevic-dev/aeo-protocol-spec" },
-      { name: "ai-procurement-decision-spec", url: "https://github.com/mizcausevic-dev/ai-procurement-decision-spec" },
       { name: "ai-incident-card-spec", url: "https://github.com/mizcausevic-dev/ai-incident-card-spec" },
-      { name: "clinical-ai-disclosure-spec", url: "https://github.com/mizcausevic-dev/clinical-ai-disclosure-spec" }
     ],
     // Real, owned live surface (also linked from the footer). Only this platform
     // gets a live link — no per-platform URLs are invented for the rest.
@@ -34,24 +31,15 @@ const namedPlatformDefinitions = [
     description:
       "Software that consumes the Suite specs: drafters, validators, policy engines, registries, attestation, audit-stream, and MCP servers.",
     repos: [
-      { name: "kg-hosted-validator", url: "https://github.com/mizcausevic-dev/kg-hosted-validator" },
-      { name: "aeo-registry", url: "https://github.com/mizcausevic-dev/aeo-registry" },
-      { name: "audit-stream-py", url: "https://github.com/mizcausevic-dev/audit-stream-py" },
-      { name: "kg-governance-dashboard", url: "https://github.com/mizcausevic-dev/kg-governance-dashboard" },
-      { name: "audit-stream-prometheus", url: "https://github.com/mizcausevic-dev/audit-stream-prometheus" }
     ],
     tone: "bert" as const
   },
   {
     name: "AEO Reference Stack",
     description:
-      "Five-layer reference implementation for the AEO Protocol: SDKs across five languages, a CLI, a BFS crawler, an always-on validator service, and an HTTP graph-query service.",
+      "Reference implementation for the AEO Protocol: SDKs, a CLI, a BFS crawler, an always-on validator service, and an HTTP graph-query service.",
     repos: [
-      { name: "aeo-cli", url: "https://github.com/mizcausevic-dev/aeo-cli" },
-      { name: "aeo-sdk-swift", url: "https://github.com/mizcausevic-dev/aeo-sdk-swift" },
       { name: "aeo-sdk-go", url: "https://github.com/mizcausevic-dev/aeo-sdk-go" },
-      { name: "aeo-sdk-rust", url: "https://github.com/mizcausevic-dev/aeo-sdk-rust" },
-      { name: "aeo-sdk-typescript", url: "https://github.com/mizcausevic-dev/aeo-sdk-typescript" }
     ],
     tone: "cyan" as const
   },
@@ -60,11 +48,6 @@ const namedPlatformDefinitions = [
     description:
       "Production primitives for AI agent fleets: routing, eval gates, canary rollout, governance-as-code, observability, identity, and redaction.",
     repos: [
-      { name: "prompt-injection-bench-web", url: "https://github.com/mizcausevic-dev/prompt-injection-bench-web" },
-      { name: "agent-codex", url: "https://github.com/mizcausevic-dev/agent-codex" },
-      { name: "agentobserve-dashboard", url: "https://github.com/mizcausevic-dev/agentobserve-dashboard" },
-      { name: "mcp-sentinel-dashboard", url: "https://github.com/mizcausevic-dev/mcp-sentinel-dashboard" },
-      { name: "rag-sentinel-dashboard", url: "https://github.com/mizcausevic-dev/rag-sentinel-dashboard" }
     ],
     tone: "plum" as const
   },
@@ -74,10 +57,6 @@ const namedPlatformDefinitions = [
       "Async reliability primitives plus SRE math: rate limiter, circuit breaker, retry, bulkhead, SLO and error-budget tracking, and request shadowing.",
     repos: [
       { name: "latency-distribution-analyzer", url: "https://github.com/mizcausevic-dev/latency-distribution-analyzer" },
-      { name: "release-readiness-gatekeeper", url: "https://github.com/mizcausevic-dev/release-readiness-gatekeeper" },
-      { name: "error-budget-allocator", url: "https://github.com/mizcausevic-dev/error-budget-allocator" },
-      { name: "dependency-drift-watch", url: "https://github.com/mizcausevic-dev/dependency-drift-watch" },
-      { name: "support-escalation-router", url: "https://github.com/mizcausevic-dev/support-escalation-router" }
     ],
     tone: "amber" as const
   },
@@ -86,11 +65,6 @@ const namedPlatformDefinitions = [
     description:
       "Buyer-side governance: Decision Cards to PolicyBundles to live request enforcement to contract ownership to incident remediation graphs.",
     repos: [
-      { name: "policy-decision-simulator", url: "https://github.com/mizcausevic-dev/policy-decision-simulator" },
-      { name: "executive-briefing-studio", url: "https://github.com/mizcausevic-dev/executive-briefing-studio" },
-      { name: "scenario-planning-atlas", url: "https://github.com/mizcausevic-dev/scenario-planning-atlas" },
-      { name: "evidence-ranking-engine", url: "https://github.com/mizcausevic-dev/evidence-ranking-engine" },
-      { name: "decision-memory-engine", url: "https://github.com/mizcausevic-dev/decision-memory-engine" }
     ],
     tone: "rose" as const
   },
@@ -99,11 +73,7 @@ const namedPlatformDefinitions = [
     description:
       "Model Context Protocol servers exposing portfolio capabilities as Claude-callable tools. One config entry per server.",
     repos: [
-      { name: "mcp-tool-card-fleet-summary-action", url: "https://github.com/mizcausevic-dev/mcp-tool-card-fleet-summary-action" },
-      { name: "kg-protocol-detect-action", url: "https://github.com/mizcausevic-dev/kg-protocol-detect-action" },
       { name: "mcp-kinetic-gain", url: "https://github.com/mizcausevic-dev/mcp-kinetic-gain" },
-      { name: "mcp-session-recorder", url: "https://github.com/mizcausevic-dev/mcp-session-recorder" },
-      { name: "mcp-sentinel-dashboard", url: "https://github.com/mizcausevic-dev/mcp-sentinel-dashboard" }
     ],
     tone: "plum" as const
   },
@@ -112,11 +82,6 @@ const namedPlatformDefinitions = [
     description:
       "Per-spec landing pages, gallery and directory properties, and hub sites - the public face of the suite across *.kineticgain.com.",
     repos: [
-      { name: "procurement-pulse-landing", url: "https://github.com/mizcausevic-dev/procurement-pulse-landing" },
-      { name: "kinetic-gain-suite-landing", url: "https://github.com/mizcausevic-dev/kinetic-gain-suite-landing" },
-      { name: "clinical-ai-disclosure-landing", url: "https://github.com/mizcausevic-dev/clinical-ai-disclosure-landing" },
-      { name: "student-ai-disclosure-landing", url: "https://github.com/mizcausevic-dev/student-ai-disclosure-landing" },
-      { name: "prompt-provenance-landing", url: "https://github.com/mizcausevic-dev/prompt-provenance-landing" }
     ],
     tone: "cyan" as const
   },
@@ -126,10 +91,8 @@ const namedPlatformDefinitions = [
       "Standalone React, Vue, Flutter web, and TypeScript apps demonstrating dashboards, control rooms, command centers, and operator surfaces.",
     repos: [
       { name: "kinetic-gain-visualizer", url: "https://github.com/mizcausevic-dev/kinetic-gain-visualizer" },
-      { name: "kinetic-gain-operator-console", url: "https://github.com/mizcausevic-dev/kinetic-gain-operator-console" },
       { name: "portfolio-command-center", url: "https://github.com/mizcausevic-dev/portfolio-command-center" },
       { name: "flutter-operator-console", url: "https://github.com/mizcausevic-dev/flutter-operator-console" },
-      { name: "gitvisualizer", url: "https://github.com/mizcausevic-dev/gitvisualizer" }
     ],
     tone: "cyan" as const
   }
@@ -261,7 +224,7 @@ export const namedPlatforms: NamedPlatform[] = namedPlatformDefinitions.map((ent
   return {
     ...entry,
     count,
-    footer: remaining > 0 ? `+ ${remaining} more` : "All listed"
+    footer: entry.repos.length === 0 ? `${count} repos` : remaining > 0 ? `+ ${remaining} more` : "All listed"
   };
 });
 

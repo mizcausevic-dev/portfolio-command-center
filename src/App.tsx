@@ -453,7 +453,7 @@ function App() {
         <div className="hero-copy">
           <p className="snapshot-pill">{portfolioSnapshot.snapshotLabel}</p>
           <h1>
-            <span>One engineer.</span>
+            <span>Kinetic Gain.</span>
             <span className="accent-bert">{portfolioSnapshot.totalRepos} public repos.</span>
             <span>
               <span className="accent-bert">{portfolioSnapshot.languageCount} languages.</span>{" "}
@@ -461,7 +461,7 @@ function App() {
             </span>
           </h1>
           <p className="hero-intro">
-            I build platform and AI-governance engineering: open protocol specs for the answer-engine era,
+            Kinetic Gain builds platform and AI-governance engineering: open protocol specs for the answer-engine era,
             agent-fleet operations, and the reliability and decision systems that keep them accountable.
           </p>
           <p className="hero-lede">
@@ -916,6 +916,7 @@ function App() {
           <a href="https://kineticgain.com/constellation/">Constellation</a>
           <a href="https://kineticgain.com/trust/">Trust Pack</a>
           <a href="https://docs.kineticgain.com/">Docs</a>
+          <a href="https://kineticgain.com/privacy/">Privacy</a>
         </div>
         <div className="portfolio-footer-bottom">
           <span>Portfolio Constellation · GitHub catalog snapshot</span>
