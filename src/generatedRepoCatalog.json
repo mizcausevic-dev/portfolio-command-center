@@ -1,20 +1,172 @@
 [
   {
-    "name": "GCP IAM Policy Diff Lab",
-    "slug": "gcp-iam-policy-diff-lab",
-    "url": "https://gcp.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
+    "name": "MCP Kinetic Gain",
+    "slug": "mcp-kinetic-gain",
+    "url": "https://suite.kineticgain.com",
+    "platform": "MCP Servers",
+    "vertical": "HealthTech",
     "language": "TypeScript",
     "freshness": "24h",
-    "subdomain": "gcp.kineticgain.com",
-    "description": "GCP IAM policy drift lab for binding changes, org-policy posture, and public-access risk review.",
+    "subdomain": "suite.kineticgain.com",
+    "description": "Unified MCP server for all 12 Kinetic Gain Protocol Suite specs + DefenseTech (8 tools): 75 callable tools (47 spec + 16 implementation + 8 DefenseTech + 4 AI Claims Decision Card). One Claude Desktop config, stdio, no API key, no build step.",
     "topics": [
+      "aeo",
+      "agent-cards",
+      "kinetic-gain-protocol-suite",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ]
+  },
+  {
+    "name": "AEO Protocol Spec",
+    "slug": "aeo-protocol-spec",
+    "url": "https://github.com/mizcausevic-dev/aeo-protocol-spec",
+    "platform": "AEO Reference Stack",
+    "vertical": "Insurance / InsurTech",
+    "language": "JavaScript",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "AEO Protocol v0.1 draft. A well-known JSON document at /.well-known/aeo.json that lets entities declare authoritative claims, citation preferences, and audit hooks for answer engines. Spec + JSON Schema + Person/Organization/Product examples.",
+    "topics": [
+      "aeo",
+      "ai-governance",
+      "answer-engine-optimization",
+      "entity-graph",
+      "generative-engine-optimization",
+      "json-ld"
+    ]
+  },
+  {
+    "name": "Edge Redirect Manager",
+    "slug": "edge-redirect-manager",
+    "url": "http://redirects.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "Revenue Operations",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "redirects.kineticgain.com",
+    "description": "TypeScript control plane for large redirect maps, edge rewrites, campaign continuity, and migration-safe URL behavior.",
+    "topics": [
+      "cloudflare-workers",
+      "edge-routing",
+      "growth-engineering",
+      "migration",
+      "redirects",
+      "seo"
+    ]
+  },
+  {
+    "name": "Fraud Click Filter",
+    "slug": "fraud-click-filter",
+    "url": "http://fraud.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "Data Engineering",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "fraud.kineticgain.com",
+    "description": "Traffic-integrity control plane for filtering fraudulent or low-trust clicks before they pollute analytics, attribution, and paid-efficiency reporting.",
+    "topics": [
+      "traffic-integrity",
+      "attribution",
+      "click-fraud",
+      "kinetic-gain",
+      "paid-media",
+      "revops"
+    ]
+  },
+  {
+    "name": "Revops Lead Router",
+    "slug": "revops-lead-router",
+    "url": "http://revops.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "Revenue Operations",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "revops.kineticgain.com",
+    "description": "Kinetic Gain RevOps control plane for lead routing, CRM queue integrity, speed-to-lead posture, and revenue-system bottlenecks.",
+    "topics": [
+      "growth-ops",
+      "gtm-systems",
+      "lead-routing",
+      "revenue-operations",
+      "revops",
+      "typescript"
+    ]
+  },
+  {
+    "name": "Agent Cards Spec",
+    "slug": "agent-cards-spec",
+    "url": "https://github.com/mizcausevic-dev/agent-cards-spec",
+    "platform": "Kinetic Gain Protocol Suite",
+    "vertical": "Compliance / Governance",
+    "language": "Python",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "Agent Cards v0.1 draft. Declarative JSON document disclosing an AI agent's capability surface, refusal behavior, evaluations, and deployment posture. Like HuggingFace model cards, but for agents. Part of the Kinetic Gain Protocol Suite.",
+    "topics": [
+      "agent-governance",
+      "ai-agents",
+      "ai-governance",
+      "ai-safety",
+      "disclosure",
+      "json-schema"
+    ]
+  },
+  {
+    "name": "Prompt Provenance Spec",
+    "slug": "prompt-provenance-spec",
+    "url": "https://github.com/mizcausevic-dev/prompt-provenance-spec",
+    "platform": "Kinetic Gain Protocol Suite",
+    "vertical": "Compliance / Governance",
+    "language": "Python",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "Prompt Provenance v0.1 draft. JSON document format for versioned, lineaged, reviewable LLM prompt records: content hash, parent chain, derivation type, eval results, approval state. Part of the Kinetic Gain Protocol Suite.",
+    "topics": [
+      "ai-governance",
+      "json-schema",
+      "lineage",
+      "llm",
+      "platform-engineering",
+      "prompt-engineering"
+    ]
+  },
+  {
+    "name": "Mizcausevic Dev.github.io",
+    "slug": "mizcausevic-dev.github.io",
+    "url": "https://github.com/mizcausevic-dev/mizcausevic-dev.github.io",
+    "platform": "AEO Reference Stack",
+    "vertical": "HealthTech",
+    "language": "HTML",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "Career one-pager. Director of Web Engineering, Platform Architecture, B2B SaaS Technologist.",
+    "topics": [
+      "answer-engine-optimization",
+      "github-pages",
+      "html",
+      "personal-website",
+      "portfolio",
+      "resume"
+    ]
+  },
+  {
+    "name": "Azure Landing Zone Drift Radar",
+    "slug": "azure-landing-zone-drift-radar",
+    "url": "https://zone.kineticgain.com/",
+    "platform": "Landing Sites",
+    "vertical": "Biotech / Diagnostics",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "zone.kineticgain.com",
+    "description": "Azure landing-zone drift radar for policy inheritance gaps, owner-role drift, perimeter exposure, diagnostics coverage, and Defender posture.",
+    "topics": [
+      "azure",
       "cloud-security",
-      "gcp",
-      "google-cloud",
-      "iam-policy",
-      "org-policy",
+      "landing-zones",
+      "management-groups",
+      "platform-engineering",
       "typescript"
     ]
   },
@@ -38,22 +190,193 @@
     ]
   },
   {
-    "name": "Azure Landing Zone Drift Radar",
-    "slug": "azure-landing-zone-drift-radar",
-    "url": "https://zone.kineticgain.com/",
-    "platform": "Landing Sites",
+    "name": "GCP IAM Policy Diff Lab",
+    "slug": "gcp-iam-policy-diff-lab",
+    "url": "https://gcp.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "IAM / Security",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "gcp.kineticgain.com",
+    "description": "GCP IAM policy drift lab for binding changes, org-policy posture, and public-access risk review.",
+    "topics": [
+      "cloud-security",
+      "gcp",
+      "google-cloud",
+      "iam-policy",
+      "org-policy",
+      "typescript"
+    ]
+  },
+  {
+    "name": "Patient Consent Audit Stream",
+    "slug": "patient-consent-audit-stream",
+    "url": "https://consent.kineticgain.com",
+    "platform": "Frontend Showcase",
+    "vertical": "HealthTech",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "consent.kineticgain.com",
+    "description": "Digital Health operator surface for consent state, audit streams, and revocation-safe escalation.",
+    "topics": [
+      "audit-trail",
+      "consent-management",
+      "digital-health",
+      "medtech",
+      "typescript",
+      "privacy-operations"
+    ]
+  },
+  {
+    "name": "Prior Authorization Evidence Router",
+    "slug": "prior-authorization-evidence-router",
+    "url": "https://priorauth.kineticgain.com",
+    "platform": "Decision Intelligence",
+    "vertical": "HealthTech",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "priorauth.kineticgain.com",
+    "description": "Digital Health operator surface for prior-authorization evidence routing, payer rules, and approval-safe escalation.",
+    "topics": [
+      "digital-health",
+      "healthcare-operations",
+      "medtech",
+      "prior-authorization",
+      "revenue-cycle",
+      "typescript"
+    ]
+  },
+  {
+    "name": "Genesys Cx Disclosure Board",
+    "slug": "genesys-cx-disclosure-board",
+    "url": "https://genesys.kineticgain.com/",
+    "platform": "Agent Operations Suite",
+    "vertical": "Revenue Operations",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "genesys.kineticgain.com",
+    "description": "Operator surface for Genesys CX disclosure coverage, consent evidence, queue handoffs, and review-safe launch routing.",
+    "topics": [
+      "ai-governance",
+      "contact-center",
+      "genesys",
+      "risk-operations",
+      "typescript",
+      "cx-operations"
+    ]
+  },
+  {
+    "name": "GCP Billing Anomaly Router",
+    "slug": "gcp-billing-anomaly-router",
+    "url": "https://gcp.kineticgain.com/",
+    "platform": "Platform Reliability Stack",
+    "vertical": "Platform Engineering",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "gcp.kineticgain.com",
+    "description": "Operator surface for GCP billing anomalies, FinOps routing posture, budget breaches, export gaps, and remediation sequencing.",
+    "topics": [
+      "anomaly-detection",
+      "billing",
+      "cloud-cost",
+      "finops",
+      "gcp",
+      "typescript"
+    ]
+  },
+  {
+    "name": "Agent Tool Adapters",
+    "slug": "agent-tool-adapters",
+    "url": "https://suite.kineticgain.com",
+    "platform": "MCP Servers",
+    "vertical": "AI Platform",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "suite.kineticgain.com",
+    "description": "Convert MCP tool definitions (tools/list) into OpenAI, Anthropic, Google Gemini, and Vercel AI SDK tool/function schemas. Wire one MCP server into any agent runtime.",
+    "topics": [
+      "agents",
+      "anthropic",
+      "function-calling",
+      "gemini",
+      "mcp",
+      "model-context-protocol"
+    ]
+  },
+  {
+    "name": "Pharmacovigilance Signal Router",
+    "slug": "pharmacovigilance-signal-router",
+    "url": "https://safety.kineticgain.com/",
+    "platform": "Decision Intelligence",
+    "vertical": "Biotech / Diagnostics",
+    "language": "C#",
+    "freshness": "24h",
+    "subdomain": "safety.kineticgain.com",
+    "description": "Operator surface for biotech pharmacovigilance signals, case-routing gaps, aggregate reporting evidence, and committee-safe review posture.",
+    "topics": [
+      "adverse-events",
+      "aspnet-core",
+      "biotech",
+      "csharp",
+      "diagnostics",
+      "drug-safety"
+    ]
+  },
+  {
+    "name": "AEO Visualizer",
+    "slug": "aeo-visualizer",
+    "url": "https://mizcausevic-dev.github.io/aeo-visualizer/",
+    "platform": "AEO Reference Stack",
+    "vertical": "Insurance / InsurTech",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "mizcausevic-dev.github.io",
+    "description": "Interactive web visualizer for AEO Protocol declarations. Paste any /.well-known/aeo.json and see entity, authority, claims, and citation preferences rendered as a clean card layout. React 19 + Vite + Tailwind. Live on GitHub Pages.",
+    "topics": [
+      "aeo",
+      "aeo-protocol",
+      "github-pages",
+      "kinetic-gain-protocol-suite",
+      "react",
+      "tailwind"
+    ]
+  },
+  {
+    "name": "Portfolio Command Center",
+    "slug": "portfolio-command-center",
+    "url": "https://portfolio.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "IAM / Security",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "portfolio.kineticgain.com",
+    "description": "React + TypeScript command surface that unifies revenue, platform, growth, and security portfolio systems into one executive view.",
+    "topics": [
+      "command-center",
+      "executive-dashboard",
+      "frontend",
+      "growth-systems",
+      "platform-engineering",
+      "react"
+    ]
+  },
+  {
+    "name": "Conditional Access Posture Board",
+    "slug": "conditional-access-posture-board",
+    "url": "https://access.kineticgain.com/",
+    "platform": "Agent Operations Suite",
     "vertical": "Biotech / Diagnostics",
     "language": "TypeScript",
     "freshness": "24h",
-    "subdomain": "zone.kineticgain.com",
-    "description": "Azure landing-zone drift radar for policy inheritance gaps, owner-role drift, perimeter exposure, diagnostics coverage, and Defender posture.",
+    "subdomain": "access.kineticgain.com",
+    "description": "Conditional Access operator surface for policy posture, exclusion drift, device trust gaps, risk coverage, and remediation sequencing.",
     "topics": [
       "azure",
-      "cloud-security",
-      "landing-zones",
-      "management-groups",
-      "platform-engineering",
-      "typescript"
+      "conditional-access",
+      "entra",
+      "identity-governance",
+      "intune",
+      "security-operations"
     ]
   },
   {
@@ -76,22 +399,174 @@
     ]
   },
   {
-    "name": "Revops Lead Router",
-    "slug": "revops-lead-router",
-    "url": "http://revops.kineticgain.com/",
-    "platform": "Frontend Showcase",
+    "name": "Klaviyo Flow Consent Audit",
+    "slug": "klaviyo-flow-consent-audit",
+    "url": "https://flows.kineticgain.com/",
+    "platform": "Decision Intelligence",
     "vertical": "Revenue Operations",
     "language": "TypeScript",
     "freshness": "24h",
-    "subdomain": "revops.kineticgain.com",
-    "description": "Kinetic Gain RevOps control plane for lead routing, CRM queue integrity, speed-to-lead posture, and revenue-system bottlenecks.",
+    "subdomain": "flows.kineticgain.com",
+    "description": "Klaviyo-flavored growth-ops control plane for consent evidence, audience suppression hygiene, deliverability readiness, and send-safe flow sequencing.",
     "topics": [
+      "consent-governance",
+      "deliverability",
       "growth-ops",
-      "gtm-systems",
-      "lead-routing",
-      "revenue-operations",
+      "kinetic-gain",
+      "klaviyo",
+      "lifecycle-marketing"
+    ]
+  },
+  {
+    "name": "Identity Risk Evidence Ledger",
+    "slug": "identity-risk-evidence-ledger",
+    "url": "https://identity.kineticgain.com",
+    "platform": "Decision Intelligence",
+    "vertical": "IAM / Security",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "identity.kineticgain.com",
+    "description": "Board-ready executive intelligence surface for identity risk evidence, diligence posture, and memo-ready governance signals.",
+    "topics": [
+      "board-intelligence",
+      "diligence",
+      "executive-intelligence",
+      "identity-governance",
+      "platform-engineering",
+      "risk-scoring"
+    ]
+  },
+  {
+    "name": "Anomaly Log Hunter",
+    "slug": "anomaly-log-hunter",
+    "url": "http://anomaly.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "IAM / Security",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "anomaly.kineticgain.com",
+    "description": "Access-log anomaly detection, source clustering, and traffic-forensics posture for growth and security teams.",
+    "topics": [
+      "anomaly-detection",
+      "edge-security",
+      "growth-systems",
+      "log-analysis",
       "revops",
+      "traffic-integrity"
+    ]
+  },
+  {
+    "name": "Contract Clause Obligation Graph",
+    "slug": "contract-clause-obligation-graph",
+    "url": "https://clauses.kineticgain.com",
+    "platform": "Frontend Showcase",
+    "vertical": "Data Engineering",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "clauses.kineticgain.com",
+    "description": "LegalTech operator surface for clause extraction, obligation graphs, review blockers, and renewal-safe execution.",
+    "topics": [
+      "compliance",
+      "contract-analytics",
+      "governance",
+      "legaltech",
+      "obligation-management",
       "typescript"
+    ]
+  },
+  {
+    "name": "Regulatory Comment Intelligence Hub",
+    "slug": "regulatory-comment-intelligence-hub",
+    "url": "https://github.com/mizcausevic-dev/regulatory-comment-intelligence-hub",
+    "platform": "Decision Intelligence",
+    "vertical": "Aerospace / Drones",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "TypeScript control plane for regulatory comment intake, obligation mapping, approval posture, and evidence-packaged submission workflows.",
+    "topics": [
+      "compliance",
+      "govtech",
+      "operator-tooling",
+      "policy-automation",
+      "regtech",
+      "typescript"
+    ]
+  },
+  {
+    "name": "Claims Loss Trend Lab R",
+    "slug": "claims-loss-trend-lab-r",
+    "url": "https://loss.kineticgain.com/",
+    "platform": "Frontend Showcase",
+    "vertical": "Insurance / InsurTech",
+    "language": "R",
+    "freshness": "24h",
+    "subdomain": "loss.kineticgain.com",
+    "description": "Base-R insurance operator surface for claims trend drift, reserve adequacy, and reopen posture.",
+    "topics": [
+      "analytics",
+      "claims",
+      "insurance",
+      "insurtech",
+      "kinetic-gain",
+      "r"
+    ]
+  },
+  {
+    "name": "MCP Policy Lab",
+    "slug": "mcp-policy-lab",
+    "url": "https://github.com/mizcausevic-dev/mcp-policy-lab",
+    "platform": "MCP Servers",
+    "vertical": "IAM / Security",
+    "language": "Python",
+    "freshness": "24h",
+    "subdomain": "github.com",
+    "description": "Python FastAPI service for evaluating MCP server and tool policies, trust posture, destructive-action controls, and operator-facing review workflows.",
+    "topics": [
+      "ai-governance",
+      "backend",
+      "control-plane",
+      "fastapi",
+      "mcp",
+      "platform-security"
+    ]
+  },
+  {
+    "name": "Open Problems Atlas",
+    "slug": "open-problems-atlas",
+    "url": "https://openmathproblems.kineticgain.com",
+    "platform": "Frontend Showcase",
+    "vertical": "AI Platform",
+    "language": "TypeScript",
+    "freshness": "24h",
+    "subdomain": "openmathproblems.kineticgain.com",
+    "description": "Every open problem from Wikipedia's List of unsolved problems in mathematics, browsable and searchable, with a private encrypted research journal and a lab that computes the mathematics live.",
+    "topics": [
+      "data-provenance",
+      "katex",
+      "local-first",
+      "mathematics",
+      "number-theory",
+      "offline-first"
+    ]
+  },
+  {
+    "name": "IBM Watsonx Governance Bridge",
+    "slug": "ibm-watsonx-governance-bridge",
+    "url": "https://watsonx.kineticgain.com/",
+    "platform": "Decision Intelligence",
+    "vertical": "AI Platform",
+    "language": "Python",
+    "freshness": "24h",
+    "subdomain": "watsonx.kineticgain.com",
+    "description": "Python request-time governance bridge for IBM watsonx.ai. Enforces Decision Card derived PolicyBundles on chat and text-generation calls with IBM Cloud IAM auth, x-kg-correlation-id propagation, and audit-stream events.",
+    "topics": [
+      "ai-governance",
+      "enterprise-ai",
+      "ibm",
+      "python",
+      "watsonx",
+      "policybundle"
     ]
   },
   {
@@ -114,22 +589,22 @@
     ]
   },
   {
-    "name": "Edge Redirect Manager",
-    "slug": "edge-redirect-manager",
-    "url": "http://redirects.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
+    "name": "AI Evidence Format Spec",
+    "slug": "ai-evidence-format-spec",
+    "url": "https://github.com/mizcausevic-dev/ai-evidence-format-spec",
+    "platform": "Kinetic Gain Protocol Suite",
+    "vertical": "Insurance / InsurTech",
+    "language": "Python",
     "freshness": "24h",
-    "subdomain": "redirects.kineticgain.com",
-    "description": "TypeScript control plane for large redirect maps, edge rewrites, campaign continuity, and migration-safe URL behavior.",
+    "subdomain": "github.com",
+    "description": "AI Evidence Format v0.1 draft. JSON document format for structured citations that travel with LLM-generated claims: source identity, span selector, retrieval confidence, freshness, content hash, declared synthesis role. Part of the Kinetic Gain Protocol Suite.",
     "topics": [
-      "cloudflare-workers",
-      "edge-routing",
-      "growth-engineering",
-      "migration",
-      "redirects",
-      "seo"
+      "ai-citations",
+      "ai-governance",
+      "answer-engine",
+      "evidence",
+      "json-schema",
+      "kinetic-gain-protocol-suite"
     ]
   },
   {
@@ -171,177 +646,6 @@
     ]
   },
   {
-    "name": "Conditional Access Posture Board",
-    "slug": "conditional-access-posture-board",
-    "url": "https://access.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "access.kineticgain.com",
-    "description": "Conditional Access operator surface for policy posture, exclusion drift, device trust gaps, risk coverage, and remediation sequencing.",
-    "topics": [
-      "azure",
-      "conditional-access",
-      "entra",
-      "identity-governance",
-      "intune",
-      "security-operations"
-    ]
-  },
-  {
-    "name": "Prior Authorization Evidence Router",
-    "slug": "prior-authorization-evidence-router",
-    "url": "https://priorauth.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "HealthTech",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "priorauth.kineticgain.com",
-    "description": "Digital Health operator surface for prior-authorization evidence routing, payer rules, and approval-safe escalation.",
-    "topics": [
-      "digital-health",
-      "healthcare-operations",
-      "medtech",
-      "prior-authorization",
-      "revenue-cycle",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Patient Consent Audit Stream",
-    "slug": "patient-consent-audit-stream",
-    "url": "https://consent.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "HealthTech",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "consent.kineticgain.com",
-    "description": "Digital Health operator surface for consent state, audit streams, and revocation-safe escalation.",
-    "topics": [
-      "audit-trail",
-      "consent-management",
-      "digital-health",
-      "medtech",
-      "typescript",
-      "privacy-operations"
-    ]
-  },
-  {
-    "name": "AEO Visualizer",
-    "slug": "aeo-visualizer",
-    "url": "https://mizcausevic-dev.github.io/aeo-visualizer/",
-    "platform": "AEO Reference Stack",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "mizcausevic-dev.github.io",
-    "description": "Interactive web visualizer for AEO Protocol declarations. Paste any /.well-known/aeo.json and see entity, authority, claims, and citation preferences rendered as a clean card layout. React 19 + Vite + Tailwind. Live on GitHub Pages.",
-    "topics": [
-      "aeo",
-      "aeo-protocol",
-      "github-pages",
-      "kinetic-gain-protocol-suite",
-      "react",
-      "tailwind"
-    ]
-  },
-  {
-    "name": "MCP Policy Lab",
-    "slug": "mcp-policy-lab",
-    "url": "https://github.com/mizcausevic-dev/mcp-policy-lab",
-    "platform": "MCP Servers",
-    "vertical": "IAM / Security",
-    "language": "Python",
-    "freshness": "24h",
-    "subdomain": "github.com",
-    "description": "Python FastAPI service for evaluating MCP server and tool policies, trust posture, destructive-action controls, and operator-facing review workflows.",
-    "topics": [
-      "ai-governance",
-      "backend",
-      "control-plane",
-      "fastapi",
-      "mcp",
-      "platform-security"
-    ]
-  },
-  {
-    "name": "Genesys Cx Disclosure Board",
-    "slug": "genesys-cx-disclosure-board",
-    "url": "https://genesys.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "genesys.kineticgain.com",
-    "description": "Operator surface for Genesys CX disclosure coverage, consent evidence, queue handoffs, and review-safe launch routing.",
-    "topics": [
-      "ai-governance",
-      "contact-center",
-      "genesys",
-      "risk-operations",
-      "typescript",
-      "cx-operations"
-    ]
-  },
-  {
-    "name": "MCP Kinetic Gain",
-    "slug": "mcp-kinetic-gain",
-    "url": "https://suite.kineticgain.com",
-    "platform": "MCP Servers",
-    "vertical": "HealthTech",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "suite.kineticgain.com",
-    "description": "Unified MCP server for all 12 Kinetic Gain Protocol Suite specs + DefenseTech (8 tools): 75 callable tools (47 spec + 16 implementation + 8 DefenseTech + 4 AI Claims Decision Card). One Claude Desktop config, stdio, no API key, no build step.",
-    "topics": [
-      "aeo",
-      "agent-cards",
-      "kinetic-gain-protocol-suite",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol"
-    ]
-  },
-  {
-    "name": "IBM Watsonx Governance Bridge",
-    "slug": "ibm-watsonx-governance-bridge",
-    "url": "https://watsonx.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "Python",
-    "freshness": "24h",
-    "subdomain": "watsonx.kineticgain.com",
-    "description": "Python request-time governance bridge for IBM watsonx.ai. Enforces Decision Card derived PolicyBundles on chat and text-generation calls with IBM Cloud IAM auth, x-kg-correlation-id propagation, and audit-stream events.",
-    "topics": [
-      "ai-governance",
-      "enterprise-ai",
-      "ibm",
-      "python",
-      "watsonx",
-      "policybundle"
-    ]
-  },
-  {
-    "name": "Claims Loss Trend Lab R",
-    "slug": "claims-loss-trend-lab-r",
-    "url": "https://loss.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Insurance / InsurTech",
-    "language": "R",
-    "freshness": "24h",
-    "subdomain": "loss.kineticgain.com",
-    "description": "Base-R insurance operator surface for claims trend drift, reserve adequacy, and reopen posture.",
-    "topics": [
-      "analytics",
-      "claims",
-      "insurance",
-      "insurtech",
-      "kinetic-gain",
-      "r"
-    ]
-  },
-  {
     "name": "AI Brand Guardrails",
     "slug": "ai-brand-guardrails",
     "url": "http://brand.kineticgain.com/",
@@ -358,44 +662,6 @@
       "gtm-systems",
       "kinetic-gain",
       "policy-engine"
-    ]
-  },
-  {
-    "name": "Anomaly Log Hunter",
-    "slug": "anomaly-log-hunter",
-    "url": "http://anomaly.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "anomaly.kineticgain.com",
-    "description": "Access-log anomaly detection, source clustering, and traffic-forensics posture for growth and security teams.",
-    "topics": [
-      "anomaly-detection",
-      "edge-security",
-      "growth-systems",
-      "log-analysis",
-      "revops",
-      "traffic-integrity"
-    ]
-  },
-  {
-    "name": "AWS Guardduty Triage Board",
-    "slug": "aws-guardduty-triage-board",
-    "url": "https://guardduty.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "24h",
-    "subdomain": "guardduty.kineticgain.com",
-    "description": "Operator surface for AWS GuardDuty detector and finding triage, credential abuse, runtime compromise, exfiltration signals, and response sequencing.",
-    "topics": [
-      "aws",
-      "cloud-security",
-      "guardduty",
-      "incident-response",
-      "threat-detection",
-      "typescript"
     ]
   },
   {
@@ -428,44 +694,6 @@
     "subdomain": "mizcausevic-dev.github.io",
     "description": "Skill Audit: Offline, zero-telemetry viewer for AI agent skills, specialists, and MCP health.",
     "topics": []
-  },
-  {
-    "name": "Sensor Health Drift Monitor",
-    "slug": "sensor-health-drift-monitor",
-    "url": "https://sensor.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Robotics",
-    "language": "Rust",
-    "freshness": "7d",
-    "subdomain": "sensor.kineticgain.com",
-    "description": "Rust robotics operator surface for sensor drift, calibration freshness, blind-zone pressure, and override-safe fleet posture.",
-    "topics": [
-      "autonomy",
-      "fleet-ops",
-      "industrial-automation",
-      "operator-surface",
-      "robotics",
-      "rust"
-    ]
-  },
-  {
-    "name": "Clause Obligation Ledger Rs",
-    "slug": "clause-obligation-ledger-rs",
-    "url": "https://ledger.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Revenue Operations",
-    "language": "Rust",
-    "freshness": "7d",
-    "subdomain": "ledger.kineticgain.com",
-    "description": "Rust control plane for clause obligation ledgers, append-only review events, and renewal-safe evidence posture.",
-    "topics": [
-      "audit-ledger",
-      "evidence-lineage",
-      "growth-engineering",
-      "legaltech",
-      "rust",
-      "renewal-ops"
-    ]
   },
   {
     "name": "Xplainvid",
@@ -512,7 +740,7 @@
     "platform": "Agent Operations Suite",
     "vertical": "HealthTech",
     "language": "JavaScript",
-    "freshness": "7d",
+    "freshness": "30d",
     "subdomain": "mizcausevic-dev.github.io",
     "description": "Self-hosted API health monitor: a REST API and dashboard for scheduled endpoint checks with assertions, latency by connection phase, incidents and an unexpected-response log. Zero dependencies.",
     "topics": [
@@ -629,42 +857,6 @@
       "developer-tools",
       "javascript",
       "supply-chain"
-    ]
-  },
-  {
-    "name": "Donor Cohort Risk Lab R",
-    "slug": "donor-cohort-risk-lab-r",
-    "url": "https://donors.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Nonprofit / Foundation Ops",
-    "language": "R",
-    "freshness": "30d",
-    "subdomain": "donors.kineticgain.com",
-    "description": "Base-R nonprofit operator surface for donor retention drift, upgrade pressure, and stewardship gaps.",
-    "topics": [
-      "fundraising",
-      "kinetic-gain",
-      "nonprofit",
-      "operator-surface",
-      "r"
-    ]
-  },
-  {
-    "name": "Care Variation Analysis Notebook R",
-    "slug": "care-variation-analysis-notebook-r",
-    "url": "https://care.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "HealthTech",
-    "language": "R",
-    "freshness": "30d",
-    "subdomain": "care.kineticgain.com",
-    "description": "Base-R healthcare operator surface for care-pathway variation, LOS drift, readmission pressure, and follow-up reliability.",
-    "topics": [
-      "analytics",
-      "healthcare",
-      "kinetic-gain",
-      "operator-surface",
-      "r"
     ]
   },
   {
@@ -834,120 +1026,6 @@
       "react",
       "ssr",
       "wai-aria"
-    ]
-  },
-  {
-    "name": "Vendor Proof Gap Monitor",
-    "slug": "vendor-proof-gap-monitor",
-    "url": "https://proofgap.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "proofgap.kineticgain.com",
-    "description": "Executive proof-gap surface for claim coverage, evidence freshness, benchmark confidence, and reuse safety.",
-    "topics": [
-      "benchmarking",
-      "board-readiness",
-      "diligence",
-      "executive-intelligence",
-      "typescript",
-      "proof-gap"
-    ]
-  },
-  {
-    "name": "Vendor Replacement Intelligence",
-    "slug": "vendor-replacement-intelligence",
-    "url": "https://replace.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "replace.kineticgain.com",
-    "description": "Executive-intelligence surface for vendor replacement candidates, switching risk, savings narratives, and board-ready decision packets.",
-    "topics": [
-      "board-intelligence",
-      "cost-savings",
-      "diligence",
-      "executive-intelligence",
-      "platform-engineering",
-      "risk-scoring"
-    ]
-  },
-  {
-    "name": "Board Growth Sequencing Brief",
-    "slug": "board-growth-sequencing-brief",
-    "url": "https://github.com/mizcausevic-dev/board-growth-sequencing-brief",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "github.com",
-    "description": "Board-ready growth sequencing brief for expansion pacing, dependency order, capacity unlocks, and board-safe market-entry timing.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "dependency-order",
-      "expansion-pacing",
-      "growth-sequencing"
-    ]
-  },
-  {
-    "name": "Portfolio Allocation Risk Studio",
-    "slug": "portfolio-allocation-risk-studio",
-    "url": "https://allocation.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "allocation.kineticgain.com",
-    "description": "Board-ready allocation-risk surface for concentration, downside clustering, and capital-misalallocation pressure.",
-    "topics": [
-      "board-intelligence",
-      "capital-allocation",
-      "executive-intelligence",
-      "investment-priority",
-      "portfolio-benchmarking",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Expansion Capacity Map",
-    "slug": "board-expansion-capacity-map",
-    "url": "https://expansion.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "expansion.kineticgain.com",
-    "description": "Board-ready expansion capacity map for throughput ceilings, operator bandwidth, delivery bottlenecks, and board-safe growth sequencing.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "board-expansion-capacity-map",
-      "board-growth-sequencing",
-      "expansion-capacity"
-    ]
-  },
-  {
-    "name": "Boardroom Sparring Partner",
-    "slug": "boardroom-sparring-partner",
-    "url": "https://sparring.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "30d",
-    "subdomain": "sparring.kineticgain.com",
-    "description": "Board-prep intelligence surface for executive questions, pushback rehearsal, memo posture, and investor-facing readiness. Library + CLI.",
-    "topics": [
-      "board-memo",
-      "executive-intelligence",
-      "investor-readiness",
-      "typescript",
-      "board-readiness",
-      "boardroom-sparring"
     ]
   },
   {
@@ -5006,272 +5084,6 @@
     "topics": []
   },
   {
-    "name": "Mizcausevic Dev.github.io",
-    "slug": "mizcausevic-dev.github.io",
-    "url": "https://github.com/mizcausevic-dev/mizcausevic-dev.github.io",
-    "platform": "AEO Reference Stack",
-    "vertical": "HealthTech",
-    "language": "HTML",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Career one-pager. Director of Web Engineering, Platform Architecture, B2B SaaS Technologist.",
-    "topics": [
-      "answer-engine-optimization",
-      "github-pages",
-      "html",
-      "personal-website",
-      "portfolio",
-      "resume"
-    ]
-  },
-  {
-    "name": "Dispatch Reliability Control Room",
-    "slug": "dispatch-reliability-control-room",
-    "url": "https://dispatch.kineticgain.com",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "dispatch.kineticgain.com",
-    "description": "Mobility operator surface for dispatch readiness, route adherence, and SLA-safe intervention.",
-    "topics": [
-      "dispatch",
-      "mobility",
-      "operations",
-      "reliability",
-      "transportation",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Efficiency Proof Room",
-    "slug": "board-efficiency-proof-room",
-    "url": "https://github.com/mizcausevic-dev/board-efficiency-proof-room",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Board-ready efficiency proof room for realized savings evidence, owner follow-through, and unresolved operating leakage.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-governance",
-      "typescript",
-      "board-efficiency",
-      "efficiency-proof"
-    ]
-  },
-  {
-    "name": "Board Growth Risk Thresholds",
-    "slug": "board-growth-risk-thresholds",
-    "url": "https://thresholds.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "thresholds.kineticgain.com",
-    "description": "Board-ready growth risk thresholds for pacing guardrails, downside triggers, execution failure signals, and board-safe intervention points.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "board-guardrails",
-      "downside-triggers",
-      "growth-risk-thresholds"
-    ]
-  },
-  {
-    "name": "Honeypot Form Validator",
-    "slug": "honeypot-form-validator",
-    "url": "http://honeypot.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Aerospace / Drones",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "honeypot.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for honeypot traps, submission heuristics, and UX-safe spam protection on high-intent lead forms.",
-    "topics": [
-      "form-validation",
-      "growth-systems",
-      "lead-capture",
-      "revops",
-      "spam-protection",
-      "traffic-integrity"
-    ]
-  },
-  {
-    "name": "Contract Clause Obligation Graph",
-    "slug": "contract-clause-obligation-graph",
-    "url": "https://clauses.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "clauses.kineticgain.com",
-    "description": "LegalTech operator surface for clause extraction, obligation graphs, review blockers, and renewal-safe execution.",
-    "topics": [
-      "compliance",
-      "contract-analytics",
-      "governance",
-      "legaltech",
-      "obligation-management",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Cash Preservation Playbook",
-    "slug": "board-cash-preservation-playbook",
-    "url": "https://preserve.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "preserve.kineticgain.com",
-    "description": "Board-ready cash-preservation playbook for freezing spend, ring-fencing core systems, and sequencing downside containment.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-governance",
-      "typescript",
-      "board-cash-preservation",
-      "cash-preservation"
-    ]
-  },
-  {
-    "name": "Renewal Exit Readiness Brief",
-    "slug": "renewal-exit-readiness-brief",
-    "url": "https://github.com/mizcausevic-dev/renewal-exit-readiness-brief",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Board-ready executive-intelligence surface for renewal risk, exit pressure, sponsor continuity, and commercial recovery sequencing.",
-    "topics": [
-      "board-reporting",
-      "churn-risk",
-      "commercial-governance",
-      "executive-intelligence",
-      "typescript",
-      "renewal-readiness"
-    ]
-  },
-  {
-    "name": "Board Decision Recovery Readiness Brief",
-    "slug": "board-decision-recovery-readiness-brief",
-    "url": "http://recovery.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "recovery.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for scoring decision-path recovery readiness, fallback ownership, and restore confidence across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "kinetic-gain",
-      "board-decision-recovery-readiness-brief",
-      "fallback-ownership",
-      "recovery-readiness"
-    ]
-  },
-  {
-    "name": "Board Decision Bottleneck Heatmap",
-    "slug": "board-decision-bottleneck-heatmap",
-    "url": "http://bottlenecks.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "bottlenecks.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for exposing board-decision bottlenecks, review drag clusters, and owner concentration across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "board-decision-bottleneck-heatmap",
-      "bottleneck-heatmap",
-      "decision-throughput"
-    ]
-  },
-  {
-    "name": "Board Growth Execution Drag",
-    "slug": "board-growth-execution-drag",
-    "url": "https://drag.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "drag.kineticgain.com",
-    "description": "Board-ready growth execution drag surface for delivery friction, blocker accumulation, operating latency, and board-visible execution drag.",
-    "topics": [
-      "board-intelligence",
-      "delivery-friction",
-      "executive-intelligence",
-      "typescript",
-      "board-growth-execution-drag",
-      "cross-functional-blockers"
-    ]
-  },
-  {
-    "name": "SEO Vital Monitor",
-    "slug": "seo-vital-monitor",
-    "url": "http://vitals.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "vitals.kineticgain.com",
-    "description": "Core Web Vitals, Lighthouse regressions, and route-level SEO performance drift in acquisition language.",
-    "topics": [
-      "core-web-vitals",
-      "growth-systems",
-      "lighthouse",
-      "performance-monitoring",
-      "seo",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Investment Committee Scenario Lab",
-    "slug": "investment-committee-scenario-lab",
-    "url": "https://scenario.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "scenario.kineticgain.com",
-    "description": "Board-ready scenario surface for capital allocation choices, savings sequencing, and investment timing.",
-    "topics": [
-      "board-intelligence",
-      "capital-allocation",
-      "executive-intelligence",
-      "scenario-planning",
-      "typescript",
-      "investment-timing"
-    ]
-  },
-  {
-    "name": "Board Investment Priority Engine",
-    "slug": "board-investment-priority-engine",
-    "url": "https://priority.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "priority.kineticgain.com",
-    "description": "Board-ready investment-priority surface for ranking what leaders should fund, protect, hold, or trim next.",
-    "topics": [
-      "board-intelligence",
-      "capital-allocation",
-      "executive-intelligence",
-      "investment-priority",
-      "portfolio-governance",
-      "scenario-planning"
-    ]
-  },
-  {
     "name": "Lumen Drift",
     "slug": "lumen-drift",
     "url": "https://mizcausevic-dev.github.io/lumen-drift/",
@@ -5360,196 +5172,6 @@
     "topics": []
   },
   {
-    "name": "Due Diligence Gap Atlas",
-    "slug": "due-diligence-gap-atlas",
-    "url": "https://gaps.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "gaps.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for showing where diligence packets are incomplete, which workstreams are blocking readiness, how evidence coverage varies by buyer question, and what should be closed before the next investor or buyer review.",
-    "topics": [
-      "board-intelligence",
-      "due-diligence",
-      "executive-intelligence",
-      "investor-readiness",
-      "typescript",
-      "diligence-gaps"
-    ]
-  },
-  {
-    "name": "Portfolio Command Center",
-    "slug": "portfolio-command-center",
-    "url": "https://portfolio.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "portfolio.kineticgain.com",
-    "description": "React + TypeScript command surface that unifies revenue, platform, growth, and security portfolio systems into one executive view.",
-    "topics": [
-      "command-center",
-      "executive-dashboard",
-      "frontend",
-      "growth-systems",
-      "platform-engineering",
-      "react"
-    ]
-  },
-  {
-    "name": "Offer Ladder Engine",
-    "slug": "offer-ladder-engine",
-    "url": "http://offers.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "offers.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for offer sequencing, session-aware monetization ladders, and conversion-yield posture.",
-    "topics": [
-      "conversion-optimization",
-      "express",
-      "growth-marketing",
-      "monetization",
-      "pricing",
-      "revops"
-    ]
-  },
-  {
-    "name": "Board Decision Chain Integrity Brief",
-    "slug": "board-decision-chain-integrity-brief",
-    "url": "https://github.com/mizcausevic-dev/board-decision-chain-integrity-brief",
-    "platform": "Decision Intelligence",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Board-ready chain-integrity brief for tracking where decision paths fracture, escalation gaps widen, and board confidence weakens across AI, platform, revenue, FinTech, procurement, and biotech lanes.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "governance",
-      "typescript",
-      "board-risk",
-      "chain-integrity"
-    ]
-  },
-  {
-    "name": "Board Committee Throughput Scorecard",
-    "slug": "board-committee-throughput-scorecard",
-    "url": "https://throughput.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "throughput.kineticgain.com",
-    "description": "Board-ready committee-throughput surface for agenda load, decision slots, escalation turnover, and meeting-capacity tradeoffs.",
-    "topics": [
-      "board-intelligence",
-      "committee-throughput",
-      "executive-intelligence",
-      "typescript",
-      "agenda-load",
-      "board-committee-throughput-scorecard"
-    ]
-  },
-  {
-    "name": "Board Cost Takeout Command Center",
-    "slug": "board-cost-takeout-command-center",
-    "url": "https://takeout.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "takeout.kineticgain.com",
-    "description": "Board-ready cost-takeout command center for sequencing savings owners, execution blockers, and takeout proof.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-governance",
-      "typescript",
-      "board-cost-takeout",
-      "cost-takeout"
-    ]
-  },
-  {
-    "name": "Claude GTM Prompts",
-    "slug": "claude-gtm-prompts",
-    "url": "http://promptops.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "promptops.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for reusable GTM prompt operations across SEO, CRO, outbound, ICP messaging, and attribution workflows.",
-    "topics": [
-      "ai-marketing",
-      "claude",
-      "gtm-systems",
-      "kinetic-gain",
-      "prompt-ops",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Identity Risk Evidence Ledger",
-    "slug": "identity-risk-evidence-ledger",
-    "url": "https://identity.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "identity.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for identity risk evidence, diligence posture, and memo-ready governance signals.",
-    "topics": [
-      "board-intelligence",
-      "diligence",
-      "executive-intelligence",
-      "identity-governance",
-      "platform-engineering",
-      "risk-scoring"
-    ]
-  },
-  {
-    "name": "Revenue Infrastructure Scorecard",
-    "slug": "revenue-infrastructure-scorecard",
-    "url": "https://github.com/mizcausevic-dev/revenue-infrastructure-scorecard",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Executive-intelligence surface for pipeline integrity, attribution trust, reporting posture, and board-ready revenue-system scoring.",
-    "topics": [
-      "attribution",
-      "board-intelligence",
-      "executive-intelligence",
-      "pipeline-integrity",
-      "platform-engineering",
-      "revops"
-    ]
-  },
-  {
-    "name": "Portfolio Benchmark Waterfall",
-    "slug": "portfolio-benchmark-waterfall",
-    "url": "https://benchmark.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "benchmark.kineticgain.com",
-    "description": "Board-ready intelligence layer that ranks exposure, savings, investment priority, and peer-relative position across the Kinetic Gain estate.",
-    "topics": [
-      "benchmarking",
-      "board-intelligence",
-      "executive-intelligence",
-      "investment-priority",
-      "typescript",
-      "peer-gaps"
-    ]
-  },
-  {
     "name": "Lyric Pattern Analyzer",
     "slug": "lyric-pattern-analyzer",
     "url": "https://github.com/mizcausevic-dev/lyric-pattern-analyzer",
@@ -5569,668 +5191,6 @@
     ]
   },
   {
-    "name": "Board Growth Decision Latency Index",
-    "slug": "board-growth-decision-latency-index",
-    "url": "https://latency.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "latency.kineticgain.com",
-    "description": "Board-ready growth decision latency surface for approval drag, committee lag, escalation loops, and board-visible decision speed.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "growth-strategy",
-      "typescript",
-      "approval-latency",
-      "committee-lag"
-    ]
-  },
-  {
-    "name": "Catalog Schema Governance Studio",
-    "slug": "catalog-schema-governance-studio",
-    "url": "https://catalog.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "catalog.kineticgain.com",
-    "description": "Commerce operator surface for catalog schema governance, dependency blockers, and release-safe field changes.",
-    "topics": [
-      "catalog",
-      "ecommerce",
-      "merchandising",
-      "retailtech",
-      "schema-governance",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Revenue Control Breakage Map",
-    "slug": "revenue-control-breakage-map",
-    "url": "https://breakage.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "breakage.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for exposing revenue-control failures, reporting breakage, and operator-visible leakage across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "revenue-leakage",
-      "revenue-operations",
-      "typescript",
-      "control-breakage"
-    ]
-  },
-  {
-    "name": "Crop Compliance Observation Ledger",
-    "slug": "crop-compliance-observation-ledger",
-    "url": "https://crops.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "crops.kineticgain.com",
-    "description": "TypeScript control plane for crop observations, evidence blockers, field posture, and buyer-safe agri compliance operations.",
-    "topics": [
-      "agritech",
-      "audit-readiness",
-      "compliance",
-      "governance",
-      "operator-surface",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Decision Accountability Ledger",
-    "slug": "board-decision-accountability-ledger",
-    "url": "https://accountability.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "accountability.kineticgain.com",
-    "description": "Board-ready accountability-ledger surface for tracking final decision owners, override continuity, and board-safe ownership discipline.",
-    "topics": [
-      "board-intelligence",
-      "decision-accountability",
-      "executive-intelligence",
-      "owner-of-record",
-      "typescript",
-      "accountability-ledger"
-    ]
-  },
-  {
-    "name": "Board Decision Cycle Time Waterfall",
-    "slug": "board-decision-cycle-time-waterfall",
-    "url": "http://waterfall.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "waterfall.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for exposing board-decision cycle-time loss, review-stage delay, and timing waterfall pressure across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "decision-throughput",
-      "executive-intelligence",
-      "kinetic-gain",
-      "board-decision-cycle-time-waterfall",
-      "cycle-time-waterfall"
-    ]
-  },
-  {
-    "name": "Creator Partnership Deal Desk",
-    "slug": "creator-partnership-deal-desk",
-    "url": "https://creators.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "creators.kineticgain.com",
-    "description": "Creator operator surface for partnership changes, obligation blockers, and launch-safe collaboration.",
-    "topics": [
-      "creator-economy",
-      "deal-desk",
-      "growth",
-      "partnerships",
-      "social",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Security Questionnaire Answer Studio",
-    "slug": "security-questionnaire-answer-studio",
-    "url": "https://questionnaire.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "questionnaire.kineticgain.com",
-    "description": "Executive answer-studio surface for security questionnaires, trust evidence, response ownership, and cycle-time reduction.",
-    "topics": [
-      "answer-library",
-      "cycle-time",
-      "diligence",
-      "executive-intelligence",
-      "security-questionnaire",
-      "trust-evidence"
-    ]
-  },
-  {
-    "name": "Board Narrative Memo Builder",
-    "slug": "board-narrative-memo-builder",
-    "url": "https://github.com/mizcausevic-dev/board-narrative-memo-builder",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Executive board-memo surface for risk, savings, investment priority, and narrative readiness.",
-    "topics": [
-      "board-memo",
-      "diligence",
-      "executive-intelligence",
-      "investment-priority",
-      "typescript",
-      "board-narrative-memo-builder"
-    ]
-  },
-  {
-    "name": "Portfolio Benchmark Scorebook",
-    "slug": "portfolio-benchmark-scorebook",
-    "url": "https://github.com/mizcausevic-dev/portfolio-benchmark-scorebook",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Operator surface for portfolio-vs-benchmark deltas, attribution scorecards, and drift signals.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-benchmarking",
-      "scorebook",
-      "typescript",
-      "benchmark-rankings"
-    ]
-  },
-  {
-    "name": "Board Decision Remediation Sequencer",
-    "slug": "board-decision-remediation-sequencer",
-    "url": "http://remediate.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "remediate.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for sequencing remediation owners, dependencies, timing, and recoverable value across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "decision-governance",
-      "executive-intelligence",
-      "typescript",
-      "remediation-sequencing"
-    ]
-  },
-  {
-    "name": "Category Thesis Builder",
-    "slug": "category-thesis-builder",
-    "url": "https://thesis.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "thesis.kineticgain.com",
-    "description": "Executive narrative surface for category framing, investor-ready positioning, why-now clarity, and thesis-defensible company stories.",
-    "topics": [
-      "board-story",
-      "executive-intelligence",
-      "investor-narrative",
-      "market-positioning",
-      "typescript",
-      "category-strategy"
-    ]
-  },
-  {
-    "name": "Board Decision Ownership Reset Brief",
-    "slug": "board-decision-ownership-reset-brief",
-    "url": "https://ownership-reset.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "ownership-reset.kineticgain.com",
-    "description": "Board-ready ownership-reset surface for restoring final decision accountability, escalation clarity, and board-safe intervention paths.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "owner-drift",
-      "typescript",
-      "accountability-repair",
-      "approval-conflicts"
-    ]
-  },
-  {
-    "name": "Identity Cost Drift Brief",
-    "slug": "identity-cost-drift-brief",
-    "url": "https://idcost.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "idcost.kineticgain.com",
-    "description": "Board-ready identity cost drift brief for license waste, review burden, access overlap, and control reset posture.",
-    "topics": [
-      "access-governance",
-      "board-reporting",
-      "cost-optimization",
-      "executive-intelligence",
-      "finops",
-      "identity-management"
-    ]
-  },
-  {
-    "name": "Inbound Lead Scorer Ml",
-    "slug": "inbound-lead-scorer-ml",
-    "url": "http://leads.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "leads.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for scoring inbound leads using fit, behavior, attribution, and pipeline-priority signals.",
-    "topics": [
-      "lead-scoring",
-      "typescript",
-      "gtm-systems",
-      "kinetic-gain",
-      "ml-ops",
-      "revenue-ops"
-    ]
-  },
-  {
-    "name": "Trust Center Evidence Room",
-    "slug": "trust-center-evidence-room",
-    "url": "https://trust.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "trust.kineticgain.com",
-    "description": "Executive trust-room surface for evidence packaging, artifact freshness, review readiness, and buyer-safe diligence posture.",
-    "topics": [
-      "control-evidence",
-      "diligence",
-      "executive-intelligence",
-      "review-readiness",
-      "trust-center",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Scaling Readiness Brief",
-    "slug": "board-scaling-readiness-brief",
-    "url": "https://scale.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "scale.kineticgain.com",
-    "description": "Board-ready scaling readiness brief for expansion lanes, execution drag, ownership confidence, and board-safe acceleration decisions.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "scaling-readiness",
-      "typescript",
-      "board-acceleration",
-      "board-scaling-readiness-brief"
-    ]
-  },
-  {
-    "name": "Rfp Response Assembler",
-    "slug": "rfp-response-assembler",
-    "url": "https://rfp.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Aerospace / Drones",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "rfp.kineticgain.com",
-    "description": "Executive response-assembly surface for RFP coverage, differentiation, evidence reuse, and submission readiness.",
-    "topics": [
-      "differentiation",
-      "executive-intelligence",
-      "procurement",
-      "rfp",
-      "submission-readiness",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Pipeline Velocity Dash",
-    "slug": "pipeline-velocity-dash",
-    "url": "http://velocity.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "velocity.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for stage conversion, segment-level speed, sourced versus influenced pipeline, and revenue-momentum risk.",
-    "topics": [
-      "analytics",
-      "dashboard",
-      "growth-engineering",
-      "pipeline",
-      "revops",
-      "sales-ops"
-    ]
-  },
-  {
-    "name": "Board Capital Reallocation Brief",
-    "slug": "board-capital-reallocation-brief",
-    "url": "https://reallocate.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "reallocate.kineticgain.com",
-    "description": "Board-ready capital-reallocation brief for sequencing trims, protections, and reinvestment moves across the executive estate.",
-    "topics": [
-      "board-intelligence",
-      "capital-allocation",
-      "executive-intelligence",
-      "investment-priority",
-      "portfolio-governance",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Operating Model Friction Index",
-    "slug": "operating-model-friction-index",
-    "url": "https://friction.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "AI Platform",
-    "language": "HTML",
-    "freshness": "older",
-    "subdomain": "friction.kineticgain.com",
-    "description": "Operator surface for tracking decision-latency, hand-off friction, and ownership ambiguity across the operating model. Live at https://friction.kineticgain.com.",
-    "topics": [
-      "board-intelligence",
-      "coordination-overhead",
-      "executive-intelligence",
-      "operating-model",
-      "typescript",
-      "decision-drag"
-    ]
-  },
-  {
-    "name": "Board Decision Path Resilience Scorecard",
-    "slug": "board-decision-path-resilience-scorecard",
-    "url": "https://github.com/mizcausevic-dev/board-decision-path-resilience-scorecard",
-    "platform": "Decision Intelligence",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Board-ready path-resilience scorecard for tracking whether executive decision paths can absorb another cycle without fresh breakage, delay, or confidence loss.",
-    "topics": [
-      "board-intelligence",
-      "decision-path",
-      "executive-intelligence",
-      "portfolio-benchmarking",
-      "risk-scoring",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Board Decision Owner Continuity Scorecard",
-    "slug": "board-decision-owner-continuity-scorecard",
-    "url": "https://continuity.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "continuity.kineticgain.com",
-    "description": "Board-ready owner-continuity scorecard for tracking whether final decision ownership remains stable, legible, and board-safe over time.",
-    "topics": [
-      "board-intelligence",
-      "decision-ownership",
-      "executive-intelligence",
-      "typescript",
-      "board-ready",
-      "continuity-scorecard"
-    ]
-  },
-  {
-    "name": "AI Vendor Concentration Watch",
-    "slug": "ai-vendor-concentration-watch",
-    "url": "https://vendors.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "vendors.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for tracking AI vendor concentration, switching pressure, supplier dependency, and mitigation posture.",
-    "topics": [
-      "governance",
-      "typescript",
-      "vendor-replacement",
-      "ai-vendor-risk",
-      "board-ready-intelligence",
-      "supplier-concentration"
-    ]
-  },
-  {
-    "name": "Board Decision Escalation Map",
-    "slug": "board-decision-escalation-map",
-    "url": "https://escalate-map.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "escalate-map.kineticgain.com",
-    "description": "Board-ready escalation-mapping surface for committee handoffs, owner drift, decision reroutes, and board-visible intervention paths.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "committee-handoffs",
-      "decision-escalation",
-      "intervention-paths"
-    ]
-  },
-  {
-    "name": "Security Control Evidence Binder",
-    "slug": "security-control-evidence-binder",
-    "url": "https://controls.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "controls.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for packaging security controls, evidence packs, review readiness, and buyer-safe proof narratives into one reusable trust binder.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "security-controls",
-      "trust-evidence",
-      "typescript",
-      "buyer-readiness"
-    ]
-  },
-  {
-    "name": "B2b Viral Waitlist",
-    "slug": "b2b-viral-waitlist",
-    "url": "http://waitlist.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "waitlist.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for referral-driven B2B waitlists, cohort pacing, and activation-aware growth loops.",
-    "topics": [
-      "demand-generation",
-      "growth-engineering",
-      "referral-marketing",
-      "revops",
-      "typescript",
-      "waitlist"
-    ]
-  },
-  {
-    "name": "Campaign Taxonomy Governor",
-    "slug": "campaign-taxonomy-governor",
-    "url": "https://campaigns.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "campaigns.kineticgain.com",
-    "description": "Growth operator surface for campaign taxonomy, audience blockers, and launch-safe conventions.",
-    "topics": [
-      "adtech",
-      "campaigns",
-      "martech",
-      "revops",
-      "taxonomy",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Regulatory Comment Intelligence Hub",
-    "slug": "regulatory-comment-intelligence-hub",
-    "url": "https://github.com/mizcausevic-dev/regulatory-comment-intelligence-hub",
-    "platform": "Decision Intelligence",
-    "vertical": "Aerospace / Drones",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "TypeScript control plane for regulatory comment intake, obligation mapping, approval posture, and evidence-packaged submission workflows.",
-    "topics": [
-      "compliance",
-      "govtech",
-      "operator-tooling",
-      "policy-automation",
-      "regtech",
-      "typescript"
-    ]
-  },
-  {
-    "name": "RAG Deflection Bot",
-    "slug": "rag-deflection-bot",
-    "url": "http://deflect.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "deflect.kineticgain.com",
-    "description": "Kinetic Gain support-deflection surface for retrieval-grounded answers, escalation boundaries, knowledge freshness, and revenue-safe self-service.",
-    "topics": [
-      "ai-governance",
-      "knowledge-base",
-      "rag",
-      "revops",
-      "support-automation",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Backup Restore Drill Runner",
-    "slug": "backup-restore-drill-runner",
-    "url": "https://backup.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Platform Engineering",
-    "language": "Shell / Bash",
-    "freshness": "older",
-    "subdomain": "backup.kineticgain.com",
-    "description": "Bash-native operator surface for backup drills, restore timing, and recovery evidence posture.",
-    "topics": [
-      "backup",
-      "bash",
-      "disaster-recovery",
-      "kinetic-gain",
-      "operator-surface"
-    ]
-  },
-  {
-    "name": "Incident Handoff Runbook Kit",
-    "slug": "incident-handoff-runbook-kit",
-    "url": "https://runbook.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Platform Engineering",
-    "language": "Shell / Bash",
-    "freshness": "older",
-    "subdomain": "runbook.kineticgain.com",
-    "description": "Bash-native incident turnover operator surface for owner gaps, SLA drift, and evidence-complete handoffs.",
-    "topics": [
-      "handoff",
-      "incident-management",
-      "kinetic-gain",
-      "platform-engineering",
-      "runbooks",
-      "shell"
-    ]
-  },
-  {
-    "name": "Iac Saas Marketing",
-    "slug": "iac-saas-marketing",
-    "url": "http://iac.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "iac.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for scalable SaaS marketing infrastructure, promotion flow, edge posture, and environment readiness.",
-    "topics": [
-      "terraform",
-      "typescript",
-      "gtm-systems",
-      "iac",
-      "kinetic-gain",
-      "platform-engineering"
-    ]
-  },
-  {
-    "name": "Board Operating Leverage Index",
-    "slug": "board-operating-leverage-index",
-    "url": "https://leverage.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "leverage.kineticgain.com",
-    "description": "Board-ready operating leverage index for scaling motions, drag pockets, ownership readiness, and reinvestment confidence.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-governance",
-      "typescript",
-      "operating-leverage",
-      "reinvestment-confidence"
-    ]
-  },
-  {
-    "name": "Event Driven Nurture",
-    "slug": "event-driven-nurture",
-    "url": "http://nurture.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "nurture.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for event-driven nurture sequencing, conversion pacing, and activation-aware follow-up loops.",
-    "topics": [
-      "demand-generation",
-      "kinetic-gain",
-      "lifecycle-marketing",
-      "nurture",
-      "revops"
-    ]
-  },
-  {
     "name": "AEO Linter",
     "slug": "aeo-linter",
     "url": "https://github.com/mizcausevic-dev/aeo-linter",
@@ -6247,196 +5207,6 @@
       "cli",
       "generative-engine-optimization",
       "jsonld"
-    ]
-  },
-  {
-    "name": "Content Ci Gatekeeper",
-    "slug": "content-ci-gatekeeper",
-    "url": "http://content.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "content.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for release-gating CMS and markdown content before broken links, metadata drift, or redirect gaps hit production.",
-    "topics": [
-      "typescript",
-      "content-ops",
-      "gtm-systems",
-      "kinetic-gain",
-      "release-governance",
-      "seo-governance"
-    ]
-  },
-  {
-    "name": "Exit Room",
-    "slug": "exit-room",
-    "url": "https://github.com/mizcausevic-dev/exit-room",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Exit-readiness intelligence surface for red flags, diligence gaps, board narrative strength, and investor-facing deal posture. Library + CLI.",
-    "topics": [
-      "board-intelligence",
-      "diligence-pack",
-      "executive-intelligence",
-      "exit-room",
-      "typescript",
-      "board-narrative"
-    ]
-  },
-  {
-    "name": "Board Decision Resolution Confidence Scorecard",
-    "slug": "board-decision-resolution-confidence-scorecard",
-    "url": "http://confidence.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "confidence.kineticgain.com",
-    "description": "Board-ready executive-intelligence surface for scoring decision resolution confidence, evidence quality, sponsor alignment, and reversal risk across the Kinetic Gain suite.",
-    "topics": [
-      "board-intelligence",
-      "decision-confidence",
-      "evidence-quality",
-      "executive-intelligence",
-      "typescript",
-      "board-decision-resolution-confidence-scorecard"
-    ]
-  },
-  {
-    "name": "Fraud Click Filter",
-    "slug": "fraud-click-filter",
-    "url": "http://fraud.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "fraud.kineticgain.com",
-    "description": "Traffic-integrity control plane for filtering fraudulent or low-trust clicks before they pollute analytics, attribution, and paid-efficiency reporting.",
-    "topics": [
-      "traffic-integrity",
-      "attribution",
-      "click-fraud",
-      "kinetic-gain",
-      "paid-media",
-      "revops"
-    ]
-  },
-  {
-    "name": "Vertical Benchmark Comparator",
-    "slug": "vertical-benchmark-comparator",
-    "url": "https://verticals.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "verticals.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for comparing vertical operating lanes, benchmark posture, and investment-readiness tradeoffs side by side.",
-    "topics": [
-      "benchmark-analysis",
-      "board-intelligence",
-      "executive-intelligence",
-      "portfolio-benchmarking",
-      "typescript",
-      "investment-readiness"
-    ]
-  },
-  {
-    "name": "Board Approval Capacity Brief",
-    "slug": "board-approval-capacity-brief",
-    "url": "https://capacity.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "capacity.kineticgain.com",
-    "description": "Board-ready approval capacity surface for reviewer bandwidth, committee throughput, escalation coverage, and staffing tradeoffs.",
-    "topics": [
-      "board-intelligence",
-      "executive-intelligence",
-      "typescript",
-      "approval-capacity",
-      "board-approval-capacity-brief",
-      "committee-throughput"
-    ]
-  },
-  {
-    "name": "Trust Assertion Drift Monitor",
-    "slug": "trust-assertion-drift-monitor",
-    "url": "https://drift.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "drift.kineticgain.com",
-    "description": "Board-ready executive-intelligence surface for tracking where public trust assertions drift away from live evidence, ownership continuity, and buyer-safe proof posture.",
-    "topics": [
-      "board-intelligence",
-      "due-diligence",
-      "executive-intelligence",
-      "platform-governance",
-      "typescript",
-      "evidence-freshness"
-    ]
-  },
-  {
-    "name": "Shipment Exception Command Center",
-    "slug": "shipment-exception-command-center",
-    "url": "https://shipments.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "shipments.kineticgain.com",
-    "description": "Supply Chain operator surface for shipment exceptions, carrier rules, and SLA-safe recovery.",
-    "topics": [
-      "exception-management",
-      "logistics",
-      "operations",
-      "supply-chain",
-      "typescript",
-      "sla-operations"
-    ]
-  },
-  {
-    "name": "Headless WP Vue Starter",
-    "slug": "headless-wp-vue-starter",
-    "url": "http://headless.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "headless.kineticgain.com",
-    "description": "Decoupled WordPress + Vue starter with WPGraphQL contracts, preview-safe rendering, and SEO-conscious delivery.",
-    "topics": [
-      "headless-cms",
-      "nuxt",
-      "platform-engineering",
-      "typescript",
-      "vue",
-      "wordpress"
-    ]
-  },
-  {
-    "name": "Open Problems Atlas",
-    "slug": "open-problems-atlas",
-    "url": "https://openmathproblems.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "openmathproblems.kineticgain.com",
-    "description": "Every open problem from Wikipedia's List of unsolved problems in mathematics, browsable and searchable, with a private encrypted research journal and a lab that computes the mathematics live.",
-    "topics": [
-      "data-provenance",
-      "katex",
-      "local-first",
-      "mathematics",
-      "number-theory",
-      "offline-first"
     ]
   },
   {
@@ -10542,25 +9312,6 @@
     ]
   },
   {
-    "name": "Flutter Operator Console",
-    "slug": "flutter-operator-console",
-    "url": "https://flutter.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "HealthTech",
-    "language": "Dart",
-    "freshness": "older",
-    "subdomain": "flutter.kineticgain.com",
-    "description": "Flutter web operator shell for queue health, offline packets, handoff proof, and mobile-safe Kinetic Gain workflows.",
-    "topics": [
-      "agpl",
-      "dart",
-      "flutter",
-      "kinetic-gain",
-      "mobile-workflows",
-      "operator-console"
-    ]
-  },
-  {
     "name": "Tic Tac Toe 2026",
     "slug": "tic-tac-toe-2026",
     "url": "https://mizcausevic-dev.github.io/tic-tac-toe-2026/",
@@ -10599,25 +9350,6 @@
     ]
   },
   {
-    "name": "AEO Protocol Spec",
-    "slug": "aeo-protocol-spec",
-    "url": "https://github.com/mizcausevic-dev/aeo-protocol-spec",
-    "platform": "AEO Reference Stack",
-    "vertical": "Insurance / InsurTech",
-    "language": "Other",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "AEO Protocol v0.1 draft. A well-known JSON document at /.well-known/aeo.json that lets entities declare authoritative claims, citation preferences, and audit hooks for answer engines. Spec + JSON Schema + Person/Organization/Product examples.",
-    "topics": [
-      "aeo",
-      "ai-governance",
-      "answer-engine-optimization",
-      "entity-graph",
-      "generative-engine-optimization",
-      "json-ld"
-    ]
-  },
-  {
     "name": "Prompt Injection Bench",
     "slug": "prompt-injection-bench",
     "url": "https://github.com/mizcausevic-dev/prompt-injection-bench",
@@ -10634,63 +9366,6 @@
       "ai-safety",
       "benchmark",
       "corpus"
-    ]
-  },
-  {
-    "name": "Claims Vs Reality Engine",
-    "slug": "claims-vs-reality-engine",
-    "url": "https://reality.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "reality.kineticgain.com",
-    "description": "Executive-intelligence surface for claim-versus-proof review, board diligence, and vendor narrative scoring.",
-    "topics": [
-      "board-brief",
-      "board-intelligence",
-      "diligence",
-      "executive-intelligence",
-      "platform-engineering",
-      "risk-scoring"
-    ]
-  },
-  {
-    "name": "Booking Disruption Command Center",
-    "slug": "booking-disruption-command-center",
-    "url": "https://bookings.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "bookings.kineticgain.com",
-    "description": "TypeScript command center for booking disruptions, recovery blockers, guest communication posture, and hospitality-grade service restoration operations.",
-    "topics": [
-      "command-center",
-      "hospitality-tech",
-      "revops",
-      "travel-tech",
-      "typescript",
-      "webops"
-    ]
-  },
-  {
-    "name": "Pharmacovigilance Signal Router",
-    "slug": "pharmacovigilance-signal-router",
-    "url": "https://safety.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "safety.kineticgain.com",
-    "description": "Operator surface for biotech pharmacovigilance signals, case-routing gaps, aggregate reporting evidence, and committee-safe review posture.",
-    "topics": [
-      "adverse-events",
-      "aspnet-core",
-      "biotech",
-      "csharp",
-      "diagnostics",
-      "drug-safety"
     ]
   },
   {
@@ -10751,101 +9426,6 @@
     ]
   },
   {
-    "name": "Tableau Permission Audit Lab",
-    "slug": "tableau-permission-audit-lab",
-    "url": "https://tableau.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "tableau.kineticgain.com",
-    "description": "Operator control plane for Tableau permission governance, group sync drift, certification trust, and stale external sharing.",
-    "topics": [
-      "analytics-governance",
-      "audit",
-      "bi-platform",
-      "github-pages",
-      "permissions",
-      "tableau"
-    ]
-  },
-  {
-    "name": "Agent Tool Adapters",
-    "slug": "agent-tool-adapters",
-    "url": "https://suite.kineticgain.com",
-    "platform": "MCP Servers",
-    "vertical": "AI Platform",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "suite.kineticgain.com",
-    "description": "Convert MCP tool definitions (tools/list) into OpenAI, Anthropic, Google Gemini, and Vercel AI SDK tool/function schemas. Wire one MCP server into any agent runtime.",
-    "topics": [
-      "agents",
-      "anthropic",
-      "function-calling",
-      "gemini",
-      "mcp",
-      "model-context-protocol"
-    ]
-  },
-  {
-    "name": "Martech Experiment Evidence Stack",
-    "slug": "martech-experiment-evidence-stack",
-    "url": "https://martech.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "martech.kineticgain.com",
-    "description": "TypeScript operator surface for MarTech experiment evidence, consent posture, audience routing, and activation readiness, built from synthetic exports and deployed as a static site.",
-    "topics": [
-      "consent-governance",
-      "experimentation",
-      "growth-ops",
-      "martech",
-      "revops",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Detection Gap Coverage Lab",
-    "slug": "detection-gap-coverage-lab",
-    "url": "https://coverage.kineticgain.com",
-    "platform": "Agent Operations Suite",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "coverage.kineticgain.com",
-    "description": "Vendor-neutral SecOps operator surface for detection coverage, telemetry gaps, automation drift, and incident posture.",
-    "topics": [
-      "detection-engineering",
-      "secops",
-      "security-operations",
-      "siem",
-      "typescript",
-      "xdr"
-    ]
-  },
-  {
-    "name": "Firstup Employee Comm Audit",
-    "slug": "firstup-employee-comm-audit",
-    "url": "https://comms.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "comms.kineticgain.com",
-    "description": "Employee communications control plane for audience evidence, approval posture, localization readiness, and send-safe delivery sequencing.",
-    "topics": [
-      "approval-routing",
-      "employee-experience",
-      "evidence-ledger",
-      "hr-technology",
-      "internal-communications",
-      "platform-engineering"
-    ]
-  },
-  {
     "name": "Conversion Funnel Intelligence Hub",
     "slug": "conversion-funnel-intelligence-hub",
     "url": "https://mizcausevic.com/skills/",
@@ -10865,101 +9445,6 @@
     ]
   },
   {
-    "name": "Intune App Protection Lab",
-    "slug": "intune-app-protection-lab",
-    "url": "https://protect.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "protect.kineticgain.com",
-    "description": "Operator surface for Microsoft Intune app protection, BYOD scope, policy gaps, and enforcement posture.",
-    "topics": [
-      "app-protection",
-      "azure",
-      "byod",
-      "intune",
-      "mam",
-      "microsoft-365"
-    ]
-  },
-  {
-    "name": "Power BI Refresh Reliability Hub",
-    "slug": "powerbi-refresh-reliability-hub",
-    "url": "https://powerbi.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "powerbi.kineticgain.com",
-    "description": "Operator control plane for Power BI refresh reliability, gateway pressure, semantic-model drift, and stale report delivery risk.",
-    "topics": [
-      "bi-platform",
-      "github-pages",
-      "microsoft",
-      "powerbi",
-      "semantic-models",
-      "typescript"
-    ]
-  },
-  {
-    "name": "VWO Experiment Governance Mirror",
-    "slug": "vwo-experiment-governance-mirror",
-    "url": "https://experiments.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "experiments.kineticgain.com",
-    "description": "VWO-flavored growth-ops control plane for experiment targeting evidence, holdout integrity, release readiness, and measurement-safe rollout sequencing.",
-    "topics": [
-      "experimentation",
-      "growth-ops",
-      "kinetic-gain",
-      "martech",
-      "release-readiness",
-      "vwo"
-    ]
-  },
-  {
-    "name": "Rights Window Release Planner",
-    "slug": "rights-window-release-planner",
-    "url": "https://rights.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "rights.kineticgain.com",
-    "description": "Media/publishing operator surface for rights windows, clearance blockers, and release-safe launch posture.",
-    "topics": [
-      "content-operations",
-      "release-planning",
-      "rights-management",
-      "typescript",
-      "media-publishing",
-      "publishing-ops"
-    ]
-  },
-  {
-    "name": "Editorial Standards Approval Desk",
-    "slug": "editorial-standards-approval-desk",
-    "url": "https://editorial.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "editorial.kineticgain.com",
-    "description": "Media/publishing operator surface for editorial standards routing, copy-policy blockers, and approval-safe launch posture.",
-    "topics": [
-      "approval-workflows",
-      "brand-standards",
-      "content-governance",
-      "editorial-operations",
-      "media-publishing",
-      "typescript"
-    ]
-  },
-  {
     "name": "Product Eco Footprint Engine",
     "slug": "product-eco-footprint-engine",
     "url": "https://github.com/mizcausevic-dev/product-eco-footprint-engine",
@@ -10970,177 +9455,6 @@
     "subdomain": "github.com",
     "description": "Translate consumer-product impact estimates into tangible human comparisons.",
     "topics": []
-  },
-  {
-    "name": "Permit Package Readiness Hub",
-    "slug": "permit-package-readiness-hub",
-    "url": "https://permits.kineticgain.com/",
-    "platform": "Kinetic Gain Protocol Suite",
-    "vertical": "Aerospace / Drones",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "permits.kineticgain.com",
-    "description": "TypeScript control plane for permit packages, readiness blockers, inspection posture, and construction-safe submission operations.",
-    "topics": [
-      "construction-tech",
-      "revops",
-      "typescript",
-      "workflow-automation",
-      "field-operations",
-      "permitting"
-    ]
-  },
-  {
-    "name": "Menu Availability Sync Engine",
-    "slug": "menu-availability-sync-engine",
-    "url": "https://menus.kineticgain.com",
-    "platform": "Frontend Showcase",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "menus.kineticgain.com",
-    "description": "TypeScript control plane for menu availability, sync blockers, channel posture, and buyer-safe restaurant commerce operations.",
-    "topics": [
-      "availability",
-      "governance",
-      "operator-surface",
-      "restaurant-tech",
-      "typescript",
-      "food-commerce"
-    ]
-  },
-  {
-    "name": "Plant Downtime Root Cause Hub",
-    "slug": "plant-downtime-root-cause-hub",
-    "url": "https://downtime.kineticgain.com",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "downtime.kineticgain.com",
-    "description": "Manufacturing operator surface for downtime incidents, root-cause blockers, and restart-safe escalation.",
-    "topics": [
-      "downtime",
-      "industrial",
-      "manufacturing",
-      "operations",
-      "reliability",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Gov Comment Ingestor",
-    "slug": "gov-comment-ingestor",
-    "url": "https://ingestor.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Revenue Operations",
-    "language": "Go",
-    "freshness": "older",
-    "subdomain": "ingestor.kineticgain.com",
-    "description": "Go control plane for government comment ingestion, adapter drift, and evidence lineage across regulated docket workflows.",
-    "topics": [
-      "data-ingestion",
-      "golang",
-      "govtech",
-      "growth-engineering",
-      "regtech",
-      "evidence-lineage"
-    ]
-  },
-  {
-    "name": "Field Audit Mobile",
-    "slug": "field-audit-mobile",
-    "url": "https://field.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "Kotlin",
-    "freshness": "older",
-    "subdomain": "field.kineticgain.com",
-    "description": "Kotlin mobile-first field audit control plane for offline evidence capture, supervisor escalation, and governed sync posture.",
-    "topics": [
-      "compliance",
-      "field-audit",
-      "kotlin",
-      "offline-first",
-      "revops",
-      "mobile-operations"
-    ]
-  },
-  {
-    "name": "Clinical Event Narrative Review Board",
-    "slug": "clinical-event-narrative-review-board",
-    "url": "https://narrative.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "narrative.kineticgain.com",
-    "description": "Operator surface for biotech clinical-event narratives, triage gaps, physician-review posture, and submission-safe packet readiness.",
-    "topics": [
-      "aspnet-core",
-      "biotech",
-      "csharp",
-      "diagnostics",
-      "medical-review",
-      "pharmacovigilance"
-    ]
-  },
-  {
-    "name": "Wordpress Regulatory Disclosure Kit",
-    "slug": "wordpress-regulatory-disclosure-kit",
-    "url": "https://disclosure.kineticgain.com",
-    "platform": "Decision Intelligence",
-    "vertical": "Insurance / InsurTech",
-    "language": "PHP",
-    "freshness": "older",
-    "subdomain": "disclosure.kineticgain.com",
-    "description": "WordPress disclosure control plane for regulated copy, schema-aligned service disclaimers, approval evidence, and review-safe publication posture.",
-    "topics": [
-      "compliance",
-      "disclosures",
-      "governance",
-      "php",
-      "seo",
-      "wordpress"
-    ]
-  },
-  {
-    "name": "Campaign Appeal Fatigue Monitor",
-    "slug": "campaign-appeal-fatigue-monitor",
-    "url": "https://appeals.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Nonprofit / Foundation Ops",
-    "language": "Julia",
-    "freshness": "older",
-    "subdomain": "appeals.kineticgain.com",
-    "description": "Operator surface for donor appeal cadence, fatigue pressure, and stewardship-safe outreach posture.",
-    "topics": [
-      "donor-stewardship",
-      "foundation-ops",
-      "fundraising",
-      "julia",
-      "nonprofit",
-      "operator-surface"
-    ]
-  },
-  {
-    "name": "GCP Billing Anomaly Router",
-    "slug": "gcp-billing-anomaly-router",
-    "url": "https://gcp.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "gcp.kineticgain.com",
-    "description": "Operator surface for GCP billing anomalies, FinOps routing posture, budget breaches, export gaps, and remediation sequencing.",
-    "topics": [
-      "anomaly-detection",
-      "billing",
-      "cloud-cost",
-      "finops",
-      "gcp",
-      "typescript"
-    ]
   },
   {
     "name": "Partner Lead Distribution Engine",
@@ -11295,44 +9609,6 @@
     ]
   },
   {
-    "name": "AI Evidence Format Spec",
-    "slug": "ai-evidence-format-spec",
-    "url": "https://github.com/mizcausevic-dev/ai-evidence-format-spec",
-    "platform": "Kinetic Gain Protocol Suite",
-    "vertical": "Insurance / InsurTech",
-    "language": "Other",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "AI Evidence Format v0.1 draft. JSON document format for structured citations that travel with LLM-generated claims: source identity, span selector, retrieval confidence, freshness, content hash, declared synthesis role. Part of the Kinetic Gain Protocol Suite.",
-    "topics": [
-      "ai-citations",
-      "ai-governance",
-      "answer-engine",
-      "evidence",
-      "json-schema",
-      "kinetic-gain-protocol-suite"
-    ]
-  },
-  {
-    "name": "Merchant Risk Review Console",
-    "slug": "merchant-risk-review-console",
-    "url": "https://merchant.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "FinTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "merchant.kineticgain.com",
-    "description": "Operator surface for FinTech merchant risk review, chargeback pressure, reserve coverage, KYB drift, payout throttle risk, and review backlog.",
-    "topics": [
-      "chargebacks",
-      "fintech",
-      "kyc",
-      "merchant-risk",
-      "payments",
-      "platform-engineering"
-    ]
-  },
-  {
     "name": "Aerospace Mission Readiness Board",
     "slug": "aerospace-mission-readiness-board",
     "url": "https://github.com/mizcausevic-dev/aerospace-mission-readiness-board",
@@ -11349,44 +9625,6 @@
       "defense",
       "mission-assurance",
       "polyglot"
-    ]
-  },
-  {
-    "name": "BigQuery Query Cost Watch",
-    "slug": "bigquery-query-cost-watch",
-    "url": "https://bigquery.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "bigquery.kineticgain.com",
-    "description": "BigQuery operator surface for query-cost governance, slot pressure, attribution hygiene, and optimization sequencing.",
-    "topics": [
-      "bigquery",
-      "data-platform",
-      "finops",
-      "google-cloud",
-      "query-governance",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Platform Margin Leak Report",
-    "slug": "platform-margin-leak-report",
-    "url": "https://margin.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "margin.kineticgain.com",
-    "description": "Board-ready executive intelligence surface for platform margin leakage.",
-    "topics": [
-      "board-intelligence",
-      "cost-savings",
-      "diligence",
-      "executive-intelligence",
-      "platform-engineering",
-      "typescript"
     ]
   },
   {
@@ -11519,25 +9757,6 @@
       "tableau",
       "board-metrics",
       "dashboard-lineage"
-    ]
-  },
-  {
-    "name": "Specimen Chain Of Custody Console",
-    "slug": "specimen-chain-of-custody-console",
-    "url": "https://specimen.kineticgain.com/",
-    "platform": "Kinetic Gain Protocol Suite",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "specimen.kineticgain.com",
-    "description": "TypeScript biotech operator surface for specimen custody, labeling integrity, cold-chain posture, and release blockers.",
-    "topics": [
-      "biotech",
-      "chain-of-custody",
-      "diagnostics",
-      "lab-operations",
-      "typescript",
-      "pathology-logistics"
     ]
   },
   {
@@ -11788,44 +10007,6 @@
     ]
   },
   {
-    "name": "Lease Obligation Risk Board",
-    "slug": "lease-obligation-risk-board",
-    "url": "https://lease.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "lease.kineticgain.com",
-    "description": "Operator surface for lease obligations, renewal blockers, landlord packet readiness, and property-safe review posture.",
-    "topics": [
-      "embedded-analytics",
-      "operator-surface",
-      "platform-engineering",
-      "proptech",
-      "real-estate",
-      "renewal-ops"
-    ]
-  },
-  {
-    "name": "Entra Guest Access Governor",
-    "slug": "entra-guest-access-governor",
-    "url": "https://guest.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "guest.kineticgain.com",
-    "description": "Operator surface for Entra guest access governance, access reviews, sponsor ownership, inactive guest cleanup, and cross-tenant trust drift.",
-    "topics": [
-      "access-reviews",
-      "azure",
-      "b2b",
-      "entra",
-      "github-pages",
-      "guest-access"
-    ]
-  },
-  {
     "name": "GCP BigQuery Slot Commitment Advisor",
     "slug": "gcp-bigquery-slot-commitment-advisor",
     "url": "https://mizcausevic-dev.github.io/gcp-bigquery-slot-commitment-advisor/",
@@ -11842,500 +10023,6 @@
       "finops",
       "gcp",
       "kinetic-gain"
-    ]
-  },
-  {
-    "name": "Third Party Risk Evidence Ledger",
-    "slug": "third-party-risk-evidence-ledger",
-    "url": "https://vendor.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "vendor.kineticgain.com",
-    "description": "Vendor-risk operator surface for third-party evidence, review gaps, renewal blockers, and approval-safe sequencing.",
-    "topics": [
-      "evidence-ledger",
-      "grc",
-      "procurement",
-      "third-party-risk",
-      "typescript",
-      "vendor-risk"
-    ]
-  },
-  {
-    "name": "Supply Chain Scenario Sim",
-    "slug": "supply-chain-scenario-sim",
-    "url": "https://supply.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "supply.kineticgain.com",
-    "description": "Operator surface for supply-chain scenario simulation, supplier continuity, carrier shocks, customs blockers, and recovery posture.",
-    "topics": [
-      "logistics",
-      "operations",
-      "platform-engineering",
-      "scenario-simulation",
-      "supply-chain",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Klaviyo Flow Consent Audit",
-    "slug": "klaviyo-flow-consent-audit",
-    "url": "https://flows.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "flows.kineticgain.com",
-    "description": "Klaviyo-flavored growth-ops control plane for consent evidence, audience suppression hygiene, deliverability readiness, and send-safe flow sequencing.",
-    "topics": [
-      "consent-governance",
-      "deliverability",
-      "growth-ops",
-      "kinetic-gain",
-      "klaviyo",
-      "lifecycle-marketing"
-    ]
-  },
-  {
-    "name": "Research Policy Disclosure Console",
-    "slug": "research-policy-disclosure-console",
-    "url": "https://research.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "EdTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "research.kineticgain.com",
-    "description": "Higher-education operator surface for research disclosures, policy routing, and review-safe compliance posture.",
-    "topics": [
-      "coi",
-      "higher-education",
-      "irb",
-      "research-compliance",
-      "typescript",
-      "policy-disclosure"
-    ]
-  },
-  {
-    "name": "Employee AI Acceptable Use Board",
-    "slug": "employee-ai-acceptable-use-board",
-    "url": "https://policy.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "HR Tech / Employment AI",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "policy.kineticgain.com",
-    "description": "Employee AI acceptable-use control plane for policy evidence, exception posture, training readiness, and rollout-safe sequencing.",
-    "topics": [
-      "acceptable-use",
-      "ai-governance",
-      "platform-engineering",
-      "policy-evidence",
-      "security-awareness",
-      "typescript"
-    ]
-  },
-  {
-    "name": "M365 Retention Case Orchestrator",
-    "slug": "m365-retention-case-orchestrator",
-    "url": "https://retention.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "retention.kineticgain.com",
-    "description": "Operator control plane for Microsoft 365 Purview retention policies, disposition quality, and eDiscovery case posture.",
-    "topics": [
-      "compliance",
-      "ediscovery",
-      "legal-hold",
-      "microsoft-365",
-      "platform-engineering",
-      "purview"
-    ]
-  },
-  {
-    "name": "Sentinel Detection Coverage Board",
-    "slug": "sentinel-detection-coverage-board",
-    "url": "https://sentinel.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "HealthTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "sentinel.kineticgain.com",
-    "description": "Operator surface for Microsoft Sentinel detection coverage, workspace health, connector gaps, analytics rules, and incident automation posture.",
-    "topics": [
-      "azure-security",
-      "detection-engineering",
-      "incident-response",
-      "microsoft-sentinel",
-      "soc",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Snowflake Cost Governance Studio",
-    "slug": "snowflake-cost-governance-studio",
-    "url": "https://warehouse.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Data Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "warehouse.kineticgain.com",
-    "description": "Snowflake operator surface for warehouse cost governance, query hotspots, tagging hygiene, telemetry drift, and optimization sequencing.",
-    "topics": [
-      "chargeback",
-      "cost-governance",
-      "data-platform",
-      "finops",
-      "query-governance",
-      "snowflake"
-    ]
-  },
-  {
-    "name": "Integration Evidence Ledger",
-    "slug": "integration-evidence-ledger",
-    "url": "https://handoff.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Compliance / Governance",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "handoff.kineticgain.com",
-    "description": "TypeScript control plane for integration governance, missing contract packets, replay evidence, and handoff-safe review routing.",
-    "topics": [
-      "audit-operations",
-      "connector-governance",
-      "evidence-ledger",
-      "integration",
-      "platform-engineering",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Trial Protocol Deviation Monitor",
-    "slug": "trial-protocol-deviation-monitor",
-    "url": "https://trials.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "trials.kineticgain.com",
-    "description": "Life sciences operator surface for protocol deviations, CAPA pressure, and audit-safe routing.",
-    "topics": [
-      "capa",
-      "clinical-operations",
-      "gxp",
-      "life-sciences",
-      "protocol-deviation",
-      "typescript"
-    ]
-  },
-  {
-    "name": "UKG Workforce Disclosure Mirror",
-    "slug": "ukg-workforce-disclosure-mirror",
-    "url": "https://workforce.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Revenue Operations",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "workforce.kineticgain.com",
-    "description": "UKG workforce disclosure surface for employee notice coverage, acknowledgment evidence, provisioning attestations, and review-safe policy posture.",
-    "topics": [
-      "evidence-ledger",
-      "hr-technology",
-      "identity-operations",
-      "policy-governance",
-      "typescript",
-      "ukg"
-    ]
-  },
-  {
-    "name": "Claim Evidence Routing Desk",
-    "slug": "claim-evidence-routing-desk",
-    "url": "https://claims.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Insurance / InsurTech",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "claims.kineticgain.com",
-    "description": "Insurance claims operator surface for missing evidence packets, denial pressure, and appeal-safe routing.",
-    "topics": [
-      "appeals",
-      "evidence-ledger",
-      "insurance-operations",
-      "insurtech",
-      "typescript",
-      "claims-operations"
-    ]
-  },
-  {
-    "name": "Camunda Process Governance",
-    "slug": "camunda-process-governance",
-    "url": "https://process.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Platform Engineering",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "process.kineticgain.com",
-    "description": "Operator surface for Camunda process governance, approval evidence, timer drift, and review-safe execution routing.",
-    "topics": [
-      "bpmn",
-      "camunda",
-      "evidence-ledger",
-      "process-governance",
-      "task-routing",
-      "typescript"
-    ]
-  },
-  {
-    "name": "Defender Exposure Ops Center",
-    "slug": "defender-exposure-ops-center",
-    "url": "https://defender.kineticgain.com/",
-    "platform": "Agent Operations Suite",
-    "vertical": "Biotech / Diagnostics",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "defender.kineticgain.com",
-    "description": "Operator surface for Microsoft Defender exposure operations, attack-path posture, privileged identity risk, device coverage gaps, and remediation sequencing.",
-    "topics": [
-      "azure-security",
-      "exposure-management",
-      "identity-security",
-      "microsoft-defender",
-      "typescript",
-      "device-governance"
-    ]
-  },
-  {
-    "name": "Okta Access Review Orchestrator",
-    "slug": "okta-access-review-orchestrator",
-    "url": "https://okta.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "okta.kineticgain.com",
-    "description": "Okta access-review operator surface for admin decisions, privileged role governance, and remediation posture.",
-    "topics": [
-      "access-review",
-      "iam",
-      "identity-governance",
-      "okta",
-      "platform-engineering",
-      "security-operations"
-    ]
-  },
-  {
-    "name": "Intune Device Compliance Ops",
-    "slug": "intune-device-compliance-ops",
-    "url": "https://intune.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "intune.kineticgain.com",
-    "description": "Operator control plane for Microsoft Intune device compliance, stale sync risk, BYOD posture, and endpoint remediation readiness.",
-    "topics": [
-      "azure",
-      "byod",
-      "device-compliance",
-      "intune",
-      "mdm",
-      "microsoft-365"
-    ]
-  },
-  {
-    "name": "Access Certification API Dotnet",
-    "slug": "access-certification-api-dotnet",
-    "url": "https://certs.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "certs.kineticgain.com",
-    "description": "C# / ASP.NET operator surface for privileged access certification routing and attestation posture.",
-    "topics": [
-      "csharp",
-      "dotnet",
-      "governance",
-      "iam",
-      "kinetic-gain",
-      "security"
-    ]
-  },
-  {
-    "name": "Apple Device Trust Console",
-    "slug": "apple-device-trust-console",
-    "url": "https://apple.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "apple.kineticgain.com",
-    "description": "Operator surface for Apple device trust, stale check-in drift, encryption posture, and remediation readiness across macOS, iOS, and iPadOS fleets.",
-    "topics": [
-      "apple",
-      "device-trust",
-      "endpoint-security",
-      "ios",
-      "ipados",
-      "macos"
-    ]
-  },
-  {
-    "name": "Lab Instrument Change Audit",
-    "slug": "lab-instrument-change-audit",
-    "url": "https://instruments.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "instruments.kineticgain.com",
-    "description": "Operator surface for lab instrument changes, calibration drift, firmware review, and audit-safe attestation posture.",
-    "topics": [
-      "aspnet-core",
-      "biotech",
-      "calibration",
-      "csharp",
-      "diagnostics",
-      "firmware"
-    ]
-  },
-  {
-    "name": "GxP Change Control Board",
-    "slug": "gxp-change-control-board",
-    "url": "https://gxp.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "gxp.kineticgain.com",
-    "description": "C# biotech operator surface for GxP change control, validation evidence gaps, and release-safe cutover posture.",
-    "topics": [
-      "biotech",
-      "change-control",
-      "csharp",
-      "diagnostics",
-      "gxp",
-      "quality-systems"
-    ]
-  },
-  {
-    "name": "Assay Release Readiness Board",
-    "slug": "assay-release-readiness-board",
-    "url": "https://assay.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "assay.kineticgain.com",
-    "description": "Biotech / diagnostics operator surface for assay release packets, calibration freshness, variance review, and QA signoff.",
-    "topics": [
-      "assay",
-      "biotech",
-      "csharp",
-      "diagnostics",
-      "dotnet",
-      "kinetic-gain"
-    ]
-  },
-  {
-    "name": "Payment Reconciliation Exception Desk",
-    "slug": "payment-reconciliation-exception-desk",
-    "url": "https://payments.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "FinTech",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "payments.kineticgain.com",
-    "description": "Operator surface for payment reconciliation exceptions, settlement blockers, close-safe packet readiness, and finance-safe review posture.",
-    "topics": [
-      "aspnet-core",
-      "csharp",
-      "finance-operations",
-      "fintech",
-      "operator-surface",
-      "payments"
-    ]
-  },
-  {
-    "name": "Program Outcome Proof Ledger",
-    "slug": "program-outcome-proof-ledger",
-    "url": "https://outcomes.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Nonprofit / Foundation Ops",
-    "language": "Python",
-    "freshness": "older",
-    "subdomain": "outcomes.kineticgain.com",
-    "description": "Operator surface for nonprofit program outcome proof, board packets, evaluator narrative, and delivery posture.",
-    "topics": [
-      "board-reporting",
-      "evidence-ledger",
-      "foundation-ops",
-      "impact-reporting",
-      "nonprofit",
-      "operator-surface"
-    ]
-  },
-  {
-    "name": "Grant Compliance Evidence Desk",
-    "slug": "grant-compliance-evidence-desk",
-    "url": "https://grants.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Nonprofit / Foundation Ops",
-    "language": "Python",
-    "freshness": "older",
-    "subdomain": "grants.kineticgain.com",
-    "description": "Nonprofit operator surface for grant evidence, reporting posture, and deliverable readiness.",
-    "topics": [
-      "compliance",
-      "evidence-ledger",
-      "grants",
-      "nonprofit",
-      "platform-engineering",
-      "python"
-    ]
-  },
-  {
-    "name": "Diagnostic QC Evidence Router",
-    "slug": "diagnostic-qc-evidence-router",
-    "url": "https://diagnostics.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "diagnostics.kineticgain.com",
-    "description": "C# diagnostics QC evidence routing operator surface for biotech release-readiness workflows.",
-    "topics": [
-      "biotech",
-      "csharp",
-      "diagnostics",
-      "dotnet",
-      "evidence-routing",
-      "governance"
-    ]
-  },
-  {
-    "name": "Batch Deviation Capa Ledger",
-    "slug": "batch-deviation-capa-ledger",
-    "url": "https://capa.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Biotech / Diagnostics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "capa.kineticgain.com",
-    "description": "C# biotech operator surface for batch deviations, CAPA routing, effectiveness checks, and disposition posture.",
-    "topics": [
-      "aspnet-core",
-      "batch-release",
-      "biotech",
-      "capa",
-      "csharp",
-      "diagnostics"
     ]
   },
   {
@@ -12605,44 +10292,6 @@
     ]
   },
   {
-    "name": "Building Access Audit Ledger",
-    "slug": "building-access-audit-ledger",
-    "url": "https://accesslog.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "accesslog.kineticgain.com",
-    "description": "Operator surface for building access events, credential control gaps, controller drift, revocation pressure, and audit posture.",
-    "topics": [
-      "aspnet",
-      "audit-ledger",
-      "csharp",
-      "facilities-operations",
-      "platform-engineering",
-      "proptech"
-    ]
-  },
-  {
-    "name": "Robot Fleet Exception Board",
-    "slug": "robot-fleet-exception-board",
-    "url": "https://robots.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Robotics",
-    "language": "C#",
-    "freshness": "older",
-    "subdomain": "robots.kineticgain.com",
-    "description": "Operator surface for robot fleet failures, override packets, redeploy posture, and mission-safe review routing.",
-    "topics": [
-      "aspnet-core",
-      "autonomy",
-      "csharp",
-      "fleet-operations",
-      "mission-operations",
-      "operator-surface"
-    ]
-  },
-  {
     "name": "Android Samples Maps SDK",
     "slug": "android-samples-maps-sdk",
     "url": "https://developers.google.com/maps/documentation/android-sdk/",
@@ -12659,25 +10308,6 @@
       "java",
       "kotlin",
       "maps-sdk"
-    ]
-  },
-  {
-    "name": "Regulatory Reporting Mart",
-    "slug": "regulatory-reporting-mart",
-    "url": "https://reporting.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "Data Engineering",
-    "language": "Python",
-    "freshness": "older",
-    "subdomain": "reporting.kineticgain.com",
-    "description": "Warehouse-style reporting mart for docket readiness, evidence packets, and deadline pressure.",
-    "topics": [
-      "agpl",
-      "analytics",
-      "kinetic-gain",
-      "regulatory-reporting",
-      "sql",
-      "warehouse"
     ]
   },
   {
@@ -13835,25 +11465,6 @@
     ]
   },
   {
-    "name": "Cf Bot Shield Tf",
-    "slug": "cf-bot-shield-tf",
-    "url": "http://botshield.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "IAM / Security",
-    "language": "TypeScript",
-    "freshness": "older",
-    "subdomain": "botshield.kineticgain.com",
-    "description": "Board-ready Kinetic Gain surface for Cloudflare bot protection, WAF policy, and traffic-integrity posture.",
-    "topics": [
-      "bot-protection",
-      "cloudflare",
-      "edge-security",
-      "terraform",
-      "traffic-integrity",
-      "typescript"
-    ]
-  },
-  {
     "name": "Rewrite Enbs",
     "slug": "rewrite-enbs",
     "url": "https://mizcausevic-dev.github.io/rewrite-enbs/",
@@ -14544,44 +12155,6 @@
     ]
   },
   {
-    "name": "Capacity Optimizer Jl",
-    "slug": "capacity-optimizer-jl",
-    "url": "https://capacity.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "AI Platform",
-    "language": "Julia",
-    "freshness": "older",
-    "subdomain": "capacity.kineticgain.com",
-    "description": "Julia optimization surface for constrained capacity planning, lane allocation, and recovery posture.",
-    "topics": [
-      "agpl",
-      "capacity-planning",
-      "julia",
-      "kinetic-gain",
-      "operator-dashboard",
-      "optimization"
-    ]
-  },
-  {
-    "name": "Tenant Maintenance Escalation Console",
-    "slug": "tenant-maintenance-escalation-console",
-    "url": "https://tenant.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "PHP",
-    "freshness": "older",
-    "subdomain": "tenant.kineticgain.com",
-    "description": "Operator surface for tenant maintenance queues, vendor escalation, SLA posture, and service-safe property operations.",
-    "topics": [
-      "compliance",
-      "operator-surface",
-      "php",
-      "proptech",
-      "sla",
-      "vendor-escalation"
-    ]
-  },
-  {
     "name": "Zig Agent Graph Db",
     "slug": "zig-agent-graph-db",
     "url": "https://github.com/mizcausevic-dev/zig-agent-graph-db",
@@ -14598,158 +12171,6 @@
       "embedded",
       "graph",
       "graph-database"
-    ]
-  },
-  {
-    "name": "Agent Cards Spec",
-    "slug": "agent-cards-spec",
-    "url": "https://github.com/mizcausevic-dev/agent-cards-spec",
-    "platform": "Kinetic Gain Protocol Suite",
-    "vertical": "Compliance / Governance",
-    "language": "Other",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Agent Cards v0.1 draft. Declarative JSON document disclosing an AI agent's capability surface, refusal behavior, evaluations, and deployment posture. Like HuggingFace model cards, but for agents. Part of the Kinetic Gain Protocol Suite.",
-    "topics": [
-      "agent-governance",
-      "ai-agents",
-      "ai-governance",
-      "ai-safety",
-      "disclosure",
-      "json-schema"
-    ]
-  },
-  {
-    "name": "Treasury Liquidity Signal Lab",
-    "slug": "treasury-liquidity-signal-lab",
-    "url": "https://treasury.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "FinTech",
-    "language": "Julia",
-    "freshness": "older",
-    "subdomain": "treasury.kineticgain.com",
-    "description": "Julia operator surface for treasury liquidity, settlement buffers, funding pressure, and close-safe finance posture.",
-    "topics": [
-      "cash-management",
-      "finance-operations",
-      "fintech",
-      "julia",
-      "liquidity-management",
-      "operator-surface"
-    ]
-  },
-  {
-    "name": "Yield Forecast Studio",
-    "slug": "yield-forecast-studio",
-    "url": "https://yield.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "Revenue Operations",
-    "language": "Julia",
-    "freshness": "older",
-    "subdomain": "yield.kineticgain.com",
-    "description": "Julia operator surface for publishing and commerce yield forecasting, inventory planning, and shortfall posture.",
-    "topics": [
-      "ecommerce",
-      "forecasting",
-      "julia",
-      "kinetic-gain",
-      "publishing",
-      "revenue-operations"
-    ]
-  },
-  {
-    "name": "Wordpress Member Journey Consent Kit",
-    "slug": "wordpress-member-journey-consent-kit",
-    "url": "https://members.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "HealthTech",
-    "language": "PHP",
-    "freshness": "older",
-    "subdomain": "members.kineticgain.com",
-    "description": "WordPress control plane for member onboarding, lifecycle consent capture, preference evidence, and release-safe audience journey posture.",
-    "topics": [
-      "consent",
-      "kinetic-gain",
-      "lifecycle",
-      "membership",
-      "php",
-      "wordpress"
-    ]
-  },
-  {
-    "name": "Kyc Refresh Case Router",
-    "slug": "kyc-refresh-case-router",
-    "url": "https://kyc.kineticgain.com/",
-    "platform": "Decision Intelligence",
-    "vertical": "FinTech",
-    "language": "PHP",
-    "freshness": "older",
-    "subdomain": "kyc.kineticgain.com",
-    "description": "WordPress and FinTech operator surface for KYC refresh routing, beneficial-owner drift, review evidence, and account-safe remediation posture.",
-    "topics": [
-      "aml",
-      "beneficial-ownership",
-      "compliance-operations",
-      "fintech",
-      "kyc",
-      "php"
-    ]
-  },
-  {
-    "name": "Prompt Provenance Spec",
-    "slug": "prompt-provenance-spec",
-    "url": "https://github.com/mizcausevic-dev/prompt-provenance-spec",
-    "platform": "Kinetic Gain Protocol Suite",
-    "vertical": "Compliance / Governance",
-    "language": "Other",
-    "freshness": "older",
-    "subdomain": "github.com",
-    "description": "Prompt Provenance v0.1 draft. JSON document format for versioned, lineaged, reviewable LLM prompt records: content hash, parent chain, derivation type, eval results, approval state. Part of the Kinetic Gain Protocol Suite.",
-    "topics": [
-      "ai-governance",
-      "json-schema",
-      "lineage",
-      "llm",
-      "platform-engineering",
-      "prompt-engineering"
-    ]
-  },
-  {
-    "name": "Release Readiness Shell Kit",
-    "slug": "release-readiness-shell-kit",
-    "url": "https://release.kineticgain.com/",
-    "platform": "Platform Reliability Stack",
-    "vertical": "Platform Engineering",
-    "language": "Shell / Bash",
-    "freshness": "older",
-    "subdomain": "release.kineticgain.com",
-    "description": "Bash-native platform release operator surface for launch blockers, rollback posture, and freeze windows.",
-    "topics": [
-      "change-management",
-      "kinetic-gain",
-      "platform-engineering",
-      "release-engineering",
-      "rollback",
-      "runbooks"
-    ]
-  },
-  {
-    "name": "Brand Governance Styleguide",
-    "slug": "brand-governance-styleguide",
-    "url": "https://style.kineticgain.com/",
-    "platform": "Frontend Showcase",
-    "vertical": "PropTech / Real Estate",
-    "language": "HTML",
-    "freshness": "older",
-    "subdomain": "style.kineticgain.com",
-    "description": "CSS-first operator surface for brand governance, approved tokens, pattern approvals, and release-safe style posture.",
-    "topics": [
-      "brand-governance",
-      "css",
-      "design-system",
-      "kinetic-gain",
-      "styleguide",
-      "templates"
     ]
   },
   {

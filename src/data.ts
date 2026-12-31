@@ -92,7 +92,6 @@ const namedPlatformDefinitions = [
     repos: [
       { name: "kinetic-gain-visualizer", url: "https://github.com/mizcausevic-dev/kinetic-gain-visualizer" },
       { name: "portfolio-command-center", url: "https://github.com/mizcausevic-dev/portfolio-command-center" },
-      { name: "flutter-operator-console", url: "https://github.com/mizcausevic-dev/flutter-operator-console" },
     ],
     tone: "cyan" as const
   }
