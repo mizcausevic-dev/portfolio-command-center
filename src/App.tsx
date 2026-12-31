@@ -454,7 +454,7 @@ function App() {
           <p className="snapshot-pill">{portfolioSnapshot.snapshotLabel}</p>
           <h1>
             <span>Kinetic Gain.</span>
-            <span className="accent-bert">{portfolioSnapshot.totalRepos} public repos.</span>
+            <span className="accent-bert">{portfolioSnapshot.totalRepos} non-archived public repos.</span>
             <span>
               <span className="accent-bert">{portfolioSnapshot.languageCount} languages.</span>{" "}
               <span className="accent-plum">{portfolioSnapshot.platformCount} named platforms.</span>
