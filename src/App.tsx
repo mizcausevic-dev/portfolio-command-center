@@ -466,7 +466,7 @@ function App() {
           </p>
           <p className="hero-lede">
             A snapshot of public projects at{" "}
-            <a href="https://github.com/mizcausevic-dev">github.com/mizcausevic-dev</a>, classified into the named
+            <a href="https://github.com/mizcausevic-dev">github.com/mizcausevic-dev</a>, grouped by keyword rules into the named
             platforms that organise the work and the industry verticals it covers. Catalog generated on{" "}
             {portfolioSnapshot.generatedOn}. Activity windows were calculated then and do not describe current
             GitHub activity.

@@ -877,12 +877,12 @@
   {
     "name": "Board Growth Sequencing Brief",
     "slug": "board-growth-sequencing-brief",
-    "url": "https://sequence.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/board-growth-sequencing-brief",
     "platform": "Frontend Showcase",
     "vertical": "Biotech / Diagnostics",
     "language": "TypeScript",
     "freshness": "30d",
-    "subdomain": "sequence.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Board-ready growth sequencing brief for expansion pacing, dependency order, capacity unlocks, and board-safe market-entry timing.",
     "topics": [
       "board-intelligence",
@@ -5046,12 +5046,12 @@
   {
     "name": "Board Efficiency Proof Room",
     "slug": "board-efficiency-proof-room",
-    "url": "https://efficiency.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/board-efficiency-proof-room",
     "platform": "Decision Intelligence",
     "vertical": "Compliance / Governance",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "efficiency.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Board-ready efficiency proof room for realized savings evidence, owner follow-through, and unresolved operating leakage.",
     "topics": [
       "board-intelligence",
@@ -5141,12 +5141,12 @@
   {
     "name": "Renewal Exit Readiness Brief",
     "slug": "renewal-exit-readiness-brief",
-    "url": "https://renewal.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/renewal-exit-readiness-brief",
     "platform": "Frontend Showcase",
     "vertical": "Biotech / Diagnostics",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "renewal.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Board-ready executive-intelligence surface for renewal risk, exit pressure, sponsor continuity, and commercial recovery sequencing.",
     "topics": [
       "board-reporting",
@@ -5419,12 +5419,12 @@
   {
     "name": "Board Decision Chain Integrity Brief",
     "slug": "board-decision-chain-integrity-brief",
-    "url": "https://integrity.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/board-decision-chain-integrity-brief",
     "platform": "Decision Intelligence",
     "vertical": "Biotech / Diagnostics",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "integrity.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Board-ready chain-integrity brief for tracking where decision paths fracture, escalation gaps widen, and board confidence weakens across AI, platform, revenue, FinTech, procurement, and biotech lanes.",
     "topics": [
       "board-intelligence",
@@ -5514,12 +5514,12 @@
   {
     "name": "Revenue Infrastructure Scorecard",
     "slug": "revenue-infrastructure-scorecard",
-    "url": "https://revenue.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/revenue-infrastructure-scorecard",
     "platform": "Frontend Showcase",
     "vertical": "Data Engineering",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "revenue.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Executive-intelligence surface for pipeline integrity, attribution trust, reporting posture, and board-ready revenue-system scoring.",
     "topics": [
       "attribution",
@@ -5723,12 +5723,12 @@
   {
     "name": "Board Narrative Memo Builder",
     "slug": "board-narrative-memo-builder",
-    "url": "https://memo.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/board-narrative-memo-builder",
     "platform": "Frontend Showcase",
     "vertical": "AI Platform",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "memo.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Executive board-memo surface for risk, savings, investment priority, and narrative readiness.",
     "topics": [
       "board-memo",
@@ -5742,13 +5742,13 @@
   {
     "name": "Portfolio Benchmark Scorebook",
     "slug": "portfolio-benchmark-scorebook",
-    "url": "https://scorebook.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/portfolio-benchmark-scorebook",
     "platform": "Decision Intelligence",
     "vertical": "AI Platform",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "scorebook.kineticgain.com",
-    "description": "Operator surface for portfolio-vs-benchmark deltas, attribution scorecards, and drift signals. Live at https://scorebook.kineticgain.com.",
+    "subdomain": "github.com",
+    "description": "Operator surface for portfolio-vs-benchmark deltas, attribution scorecards, and drift signals.",
     "topics": [
       "board-intelligence",
       "executive-intelligence",
@@ -5969,12 +5969,12 @@
   {
     "name": "Board Decision Path Resilience Scorecard",
     "slug": "board-decision-path-resilience-scorecard",
-    "url": "https://resilience.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/board-decision-path-resilience-scorecard",
     "platform": "Decision Intelligence",
     "vertical": "Insurance / InsurTech",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "resilience.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Board-ready path-resilience scorecard for tracking whether executive decision paths can absorb another cycle without fresh breakage, delay, or confidence loss.",
     "topics": [
       "board-intelligence",
@@ -6271,12 +6271,12 @@
   {
     "name": "Exit Room",
     "slug": "exit-room",
-    "url": "https://exit.kineticgain.com",
+    "url": "https://github.com/mizcausevic-dev/exit-room",
     "platform": "Frontend Showcase",
     "vertical": "AI Platform",
     "language": "TypeScript",
     "freshness": "older",
-    "subdomain": "exit.kineticgain.com",
+    "subdomain": "github.com",
     "description": "Exit-readiness intelligence surface for red flags, diligence gaps, board narrative strength, and investor-facing deal posture. Library + CLI.",
     "topics": [
       "board-intelligence",

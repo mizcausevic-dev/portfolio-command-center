@@ -29,7 +29,7 @@ const namedPlatformDefinitions = [
   {
     name: "Kinetic Gain Implementation Stack",
     description:
-      "Software that consumes the Suite specs: drafters, validators, policy engines, registries, attestation, audit-stream, and MCP servers.",
+      "The default group: public repos that no other platform rule matches. It includes MIDI studies, short explainer animations and services, mostly in JavaScript and Python.",
     repos: [
     ],
     tone: "bert" as const
