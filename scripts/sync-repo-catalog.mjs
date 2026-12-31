@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -8,6 +8,10 @@ const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, "..");
 const outputPath = path.join(repoRoot, "src", "generatedRepoCatalog.json");
 const metadataPath = path.join(repoRoot, "src", "catalogSnapshot.json");
+
+const retired = JSON.parse(readFileSync(path.join(__dirname, "retired-sites.json"), "utf8"));
+const retiredHosts = new Set(retired.hosts);
+const retiredRepos = new Set(retired.repos);
 
 const PLATFORM_NAMES = [
   "Kinetic Gain Protocol Suite",
@@ -538,11 +542,12 @@ function titleCaseRepo(name) {
 
 function buildCatalog() {
   const repos = fetchRepos()
-    .filter((repo) => !repo.isArchived)
+    .filter((repo) => !repo.isArchived && !retiredRepos.has(repo.name))
     .map((repo) => {
       const topics = (repo.repositoryTopics ?? []).map((entry) => entry.name);
       const candidate = cleanHomepage(repo);
-      const homepage = deadHosts.has(inferSubdomain(candidate, repo.url)) ? "" : candidate;
+      const host = inferSubdomain(candidate, repo.url);
+      const homepage = deadHosts.has(host) || retiredHosts.has(host) ? "" : candidate;
       const language = normalizeLanguage(repo);
       const platform = inferPlatform(repo, homepage, topics.map((entry) => entry.toLowerCase()), language);
       const vertical = inferVertical(repo, topics.map((entry) => entry.toLowerCase()), homepage);
@@ -557,7 +562,7 @@ function buildCatalog() {
         freshness: freshnessFor(repo.pushedAt),
         subdomain: inferSubdomain(homepage, repo.url),
         description: (repo.description || "Public repo in the Kinetic Gain portfolio.")
-          .replace(/ Live at https?:\/\/([^\/\s]+?)\/?\.?(?=\s|$)/i, (text, host) => (deadHosts.has(host) ? "" : text))
+          .replace(/ Live at https?:\/\/([^\/\s]+?)\/?\.?(?=\s|$)/i, (text, host) => (deadHosts.has(host) || retiredHosts.has(host) ? "" : text))
           .trim(),
         topics: topics.slice(0, 6),
         pushedAt: repo.pushedAt,

@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import App from "./App";
+import retired from "../scripts/retired-sites.json";
 import { featuredPlatforms, namedPlatforms, repoCatalog } from "./data";
 
 // The full repo explorer is an opt-in deep-dive now; open it before asserting on
@@ -61,62 +62,52 @@ describe("App", () => {
     expect(screen.getByRole("option", { name: new RegExp(`all platforms \\(${repoCatalog.length}\\)`, "i") })).toBeInTheDocument();
   });
 
-  it("renders the refreshed biotech and polyglot entries", () => {
-    render(<App />);
-    expect(screen.getAllByText(/biotech \/ diagnostics/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/shell \/ bash/i).length).toBeGreaterThan(0);
+  // Taken from the catalog, not hard-coded: repos leave the catalog when they are archived.
+  const inVertical = (vertical: string) => repoCatalog.filter((repo) => repo.vertical === vertical);
+  const inLanguage = (language: string) => repoCatalog.filter((repo) => repo.language === language);
+  const revealAll = (count: number) => {
+    if (count > 24) fireEvent.click(screen.getByRole("button", { name: /show all \d+ repos/i }));
+  };
+  const expectOnlyGrid = (slugs: string[]) => {
+    expect(slugs.length).toBeGreaterThan(0);
+    expect(document.querySelectorAll(".repo-card").length).toBe(slugs.length);
+    slugs.forEach((slug) => expect(screen.getAllByText(slug, { exact: false }).length).toBeGreaterThan(0));
+  };
 
-    // diagnostic-qc-evidence-router sits past the first page of the Biotech set, so
-    // filter to Biotech (which opens the archive) and reveal all repos before asserting.
+  it("clicking a vertical shows exactly that vertical's repos", () => {
+    render(<App />);
+    const biotech = inVertical("Biotech / Diagnostics");
     fireEvent.click(screen.getByRole("button", { name: /biotech \/ diagnostics/i }));
-    fireEvent.click(screen.getByRole("button", { name: /show all \d+ repos/i }));
-    expect(screen.getAllByText(/diagnostic-qc-evidence-router/i).length).toBeGreaterThan(0);
-  });
-
-  it("clicking atlas items drives the repo explorer filters", () => {
-    render(<App />);
-
-    const biotechButton = screen.getByRole("button", { name: /biotech \/ diagnostics/i });
-    fireEvent.click(biotechButton);
     expect(screen.getByDisplayValue(/biotech \/ diagnostics/i)).toBeInTheDocument();
-    // Biotech spans more than one page; reveal all to reach the deep entry.
-    fireEvent.click(screen.getByRole("button", { name: /show all \d+ repos/i }));
-    expect(screen.getAllByText(/diagnostic-qc-evidence-router/i).length).toBeGreaterThan(0);
-
-    fireEvent.click(biotechButton);
-    fireEvent.click(screen.getByRole("button", { name: /shell \/ bash/i }));
-    expect(screen.getByDisplayValue(/shell \/ bash/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/backup-restore-drill-runner/i).length).toBeGreaterThan(0);
+    revealAll(biotech.length);
+    expectOnlyGrid(biotech.map((repo) => repo.slug));
   });
 
   it("language atlas clicks resolve mapped repos for polyglot lanes", () => {
     render(<App />);
-
-    fireEvent.click(screen.getByRole("button", { name: /kotlin/i }));
-    expect(screen.getByDisplayValue(/^kotlin \(\d+\)$/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/field-audit-mobile/i).length).toBeGreaterThan(0);
-
-    fireEvent.click(screen.getByRole("button", { name: /kotlin/i }));
-    fireEvent.click(screen.getByRole("button", { name: /julia/i }));
-    expect(screen.getByDisplayValue(/^julia \(\d+\)$/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/yield-forecast-studio/i).length).toBeGreaterThan(0);
-
-    fireEvent.click(screen.getByRole("button", { name: /julia/i }));
-    fireEvent.click(screen.getByRole("button", { name: /c#/i }));
-    expect(screen.getByDisplayValue(/^c# \(\d+\)$/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/access-certification-api-dotnet/i).length).toBeGreaterThan(0);
+    for (const [language, button] of [["C#", /c#/i], ["Rust", /rust/i], ["Julia", /julia/i]] as const) {
+      const repos = inLanguage(language);
+      fireEvent.click(screen.getByRole("button", { name: button }));
+      expect(screen.getByDisplayValue(new RegExp(`^${language} \\(${repos.length}\\)$`, "i"))).toBeInTheDocument();
+      expectOnlyGrid(repos.map((repo) => repo.slug));
+      fireEvent.click(screen.getByRole("button", { name: button }));
+    }
   });
 
   it("atlas clicks reset the opposing atlas dimension so drill-ins do not collapse to zero", () => {
     render(<App />);
-
     fireEvent.click(screen.getByRole("button", { name: /biotech \/ diagnostics/i }));
     expect(screen.getByDisplayValue(/biotech \/ diagnostics/i)).toBeInTheDocument();
-
-    fireEvent.click(screen.getByRole("button", { name: /kotlin/i }));
-    expect(screen.getByDisplayValue(/^kotlin \(\d+\)$/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /c#/i }));
     expect(screen.getByDisplayValue(/all verticals/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/field-audit-mobile/i).length).toBeGreaterThan(0);
+    expectOnlyGrid(inLanguage("C#").map((repo) => repo.slug));
+  });
+
+  it("lists no repo or host from a retired site", () => {
+    const gone = repoCatalog.filter(
+      (repo) => retired.repos.includes(repo.slug) || retired.hosts.some((host) => `${repo.url} ${repo.description}`.includes(`//${host}`))
+    );
+    expect(gone.map((repo) => repo.slug)).toEqual([]);
   });
 
   it("language atlas counts resolve against the same repo catalog as the grid", () => {
