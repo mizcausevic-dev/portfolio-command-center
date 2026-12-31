@@ -13,7 +13,7 @@ describe("App", () => {
     render(<App />);
     expect(screen.getByText(/portfolio constellation · github catalog snapshot \d{4}-\d{2}-\d{2}/i, { selector: "p" })).toBeInTheDocument();
     expect(screen.getByText(/do not describe current GitHub activity/i)).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: /one engineer\./i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /kinetic gain\./i })).toBeInTheDocument();
   });
 
   it("renders named platforms and atlas sections", () => {
@@ -137,11 +137,11 @@ describe("App", () => {
   it("platform and company signal chips drive the same repo grid search", () => {
     render(<App />);
 
-    fireEvent.click(screen.getByRole("button", { name: /gcp signal/i }));
-    expect(screen.getByLabelText(/search repos/i)).toHaveValue("GCP");
+    fireEvent.click(screen.getByRole("button", { name: /azure signal/i }));
+    expect(screen.getByLabelText(/search repos/i)).toHaveValue("Azure");
     expect(screen.getByDisplayValue(/all verticals/i)).toBeInTheDocument();
     expect(screen.getByDisplayValue(/all platforms/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/gcp/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/azure/i).length).toBeGreaterThan(0);
   });
 
   it("renders sticky section navigation with jump links to every section", () => {

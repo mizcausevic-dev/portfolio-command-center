@@ -174,6 +174,20 @@ const verticalOverrides = {
   "citizen-data-vault-contract-profile": "GovTech / Public Sector AI"
 };
 
+// Checked 2026-12-30: these hosts do not load (no DNS, invalid certificate or 404).
+// Their repos link to GitHub until the host serves a page again.
+const deadHosts = new Set([
+  "revenue.kineticgain.com",
+  "sequence.kineticgain.com",
+  "scorebook.kineticgain.com",
+  "integrity.kineticgain.com",
+  "memo.kineticgain.com",
+  "efficiency.kineticgain.com",
+  "resilience.kineticgain.com",
+  "exit.kineticgain.com",
+  "renewal.kineticgain.com"
+]);
+
 const genericHomepageValues = new Set([
   "https://kineticgain.com",
   "https://kineticgain.com/"
@@ -527,7 +541,8 @@ function buildCatalog() {
     .filter((repo) => !repo.isArchived)
     .map((repo) => {
       const topics = (repo.repositoryTopics ?? []).map((entry) => entry.name);
-      const homepage = cleanHomepage(repo);
+      const candidate = cleanHomepage(repo);
+      const homepage = deadHosts.has(inferSubdomain(candidate, repo.url)) ? "" : candidate;
       const language = normalizeLanguage(repo);
       const platform = inferPlatform(repo, homepage, topics.map((entry) => entry.toLowerCase()), language);
       const vertical = inferVertical(repo, topics.map((entry) => entry.toLowerCase()), homepage);
@@ -541,7 +556,9 @@ function buildCatalog() {
         language,
         freshness: freshnessFor(repo.pushedAt),
         subdomain: inferSubdomain(homepage, repo.url),
-        description: (repo.description || "Public repo in the Kinetic Gain portfolio.").trim(),
+        description: (repo.description || "Public repo in the Kinetic Gain portfolio.")
+          .replace(/ Live at https?:\/\/([^\/\s]+?)\/?\.?(?=\s|$)/i, (text, host) => (deadHosts.has(host) ? "" : text))
+          .trim(),
         topics: topics.slice(0, 6),
         pushedAt: repo.pushedAt,
         homepageUrl: homepage,

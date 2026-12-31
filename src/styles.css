@@ -256,6 +256,11 @@ select {
   display: block;
 }
 
+.hero-copy h1 .accent-bert,
+.hero-copy h1 .accent-plum {
+  color: var(--amber);
+}
+
 .accent-bert {
   color: var(--bert);
 }
