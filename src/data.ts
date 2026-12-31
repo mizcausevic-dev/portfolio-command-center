@@ -294,7 +294,7 @@ export const portfolioSnapshot: {
     { value: `${industryAtlas.length}`, label: "verticals" }
   ],
   heroMetrics: [
-    { value: `${repoCatalog.length}`, label: "public repos" },
+    { value: `${repoCatalog.length}`, label: "non-archived public repos" },
     { value: `${namedPlatforms.length}`, label: "named platforms" }
   ],
   metricClusters: [
